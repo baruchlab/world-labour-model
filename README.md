@@ -1,18 +1,18 @@
 # World Labour-Time Reproduction and Claims Model
 
-An empirically anchored, dynamic counter-model of the world economy built around **actual living labour, previous/stored labour, natural conditions, and financial claims**.
+An empirically anchored, dynamic counter-model of the world economy built around **actual living labour, previous/stored labour, real material planetary constraints and human needs, and financial claims**.
 
-The project's long-term aim is a real-time visual instrument that helps people investigate how economic activity reproduces itself through labour—and how money, debt, property, and asset valuations reorganise claims over labour and its products.
+The project's long-term aim is a real-time visual instrument that helps people investigate how economic activity reproduces itself through labour—and how money, debt, property, and asset valuations reorganise claims over labour and its products, to offer a contrast to prevailing economics orthodoxy.
 
 ## Project status
 
 **Foundations stage. There is no executable simulation or visual application yet.**
 
-The repository contains normative modelling documents and the first labour-ledger implementation. The first approved empirical case is the UK food-reproduction and claims account for 2019. Observed and inferred historical values will remain distinguishable; synthetic closures will be used only for declared gaps and hypothetical branches. Nothing in the project should be interpreted as live observation of the actual world economy or as an empirical forecast.
+The repository contains normative modelling documents and the first labour-ledger implementation. The first approved empirical case is the UK food-reproduction and claims account for 2019. Observed and inferred historical values will remain distinguishable; synthetic closures will be used only for declared gaps and hypothetical branches. As with any model, nothing in the project is a direct live observation of the actual world economy.
 
 ## Project purpose
 
-The front-door diagram places the monetary account beside the lived activity that makes economic life possible. Its organising figure is a socially reproduced human life-day: work, care, rest, consumption, natural conditions, and other people's labour. The project connects these accounts without treating money as unreal or converting human life indiscriminately into labour value.
+The opening diagram places the monetary account beside the lived activity that makes economic life possible. Its organising figure is a socially reproduced human life-day: work, care, rest, consumption, natural conditions, and other people's labour. 
 
 [![Seeing the whole economy: the monetary account and the lived reproduction account](docs/assets/diagrams/project-purpose-life-day.svg)](docs/assets/diagrams/project-purpose-life-day.svg)
 
@@ -24,7 +24,7 @@ The front-door diagram places the monetary account beside the lived activity tha
 - **Actual history is conserved.** Current reproduction-time assessments never rewrite actual labour genealogies.
 - **Living and stored labour remain distinguishable.** Stored labour is tracked through production, transfer, final consumption, scrapping, and remaining capital vintages.
 - **Natural conditions enter the labour account.** The model records labour mixed with them, enabling and maintenance labour, labour saved, and future labour required by depletion or restoration.
-- **Claims are not production.** Legal and financial claims may absorb administrative labour and establish claims over future labour or surplus without themselves constituting embodied labour.
+- **Claims are not production.** Legal and financial claims may absorb administrative labour and establish claims over future labour or surplus without themselves constituting embodied labour. Claims, however require enforcement to be effective which does implicate police, security and military labour, and their predicates. 
 - **National final demand can require a global genealogy.** Offshore direct, stored, and reproductive labour remain visible across territorial boundaries.
 - **Structural advantage requires mechanisms and incidence.** Historical and institutional claims identify beneficiaries, cost-bearing groups, evidence, and unresolved causal links rather than manufacturing a generic colonialism score.
 - **Every visual number is inspectable.** Aggregates must resolve to ledger events, named derivations, assumptions, or explicit data gaps.
@@ -72,7 +72,7 @@ The [editable two-page diagram source](docs/diagrams/world-labour-schemata/world
 
 ### 3. UK 2019 eight-slide comparative narrative
 
-Develops the comparison through global scope, labour genealogy, capital and historical time, transnational social reproduction, labour–nature metabolism, financial claims, and inherited structural position. Each slide identifies a specific explanatory gain without claiming that conventional statisticians cannot study the issue through supplementary accounts.
+Develops the comparison through global scope, labour genealogy, capital and historical time, transnational social reproduction, labour–nature metabolism, financial claims, and inherited structural position. 
 
 [![UK 2019 eight-slide comparative narrative](docs/assets/diagrams/uk-food-2019-narrative/01-headline-and-question.svg)](docs/assets/diagrams/uk-food-2019-narrative/01-headline-and-question.svg)
 
@@ -80,7 +80,7 @@ Develops the comparison through global scope, labour genealogy, capital and hist
 
 ### 4. Compact UK 2019 comparison overview
 
-Places the proposed food-chain labour genealogy and claims overlay beside real BBC-reported forecast and ONS whole-economy comparators. Both versions are structural discussion aids, not empirical labour-time results; all case-study labour values remain pending source ingestion.
+Places the proposed food-chain labour genealogy and claims overlay beside real BBC-reported forecast and ONS whole-economy comparators. All case-study labour values remain pending source ingestion.
 
 [![UK 2019 conventional account and labour-time counter-model](docs/assets/diagrams/uk-food-2019-speculative-overview.svg)](docs/assets/diagrams/uk-food-2019-speculative-overview.svg)
 
