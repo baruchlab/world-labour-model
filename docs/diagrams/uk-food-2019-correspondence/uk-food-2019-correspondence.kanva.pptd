@@ -1,0 +1,17 @@
+version: v2
+title: UK 2019 — Speculative Money–Labour Correspondences
+size:
+- 1600
+- 900
+theme:
+  colors:
+    primary: '#A94E32'
+    secondary: '#355F78'
+    text: '#1D2925'
+    background: '#F4F0E6'
+pages:
+- pages/01-same-labour-different-money.page
+- pages/02-accounting-boundaries.page
+- pages/03-actual-and-reproduction.page
+- pages/04-market-price-bridge.page
+- pages/05-claims-without-production.page

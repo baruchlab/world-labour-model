@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "scenario_id": "uk-food-2019-correspondence-synthetic-v1",
+  "base_scenario_id": "uk-food-2019",
+  "title": "UK 2019 Food Basket — Speculative Money–Labour Correspondences",
+  "period": "2019",
+  "status": "synthetic",
+  "empirical_data_imported": false,
+  "unit_definition": "One synthetic reference food basket used only to demonstrate correspondence mechanics",
+  "currency": "GBP",
+  "monetary_label": "synthetic £",
+  "actual_hours_immutable": true,
+  "observed_anchors": [],
+  "labour_components": [
+    {
+      "component_id": "uk_direct",
+      "label": "UK direct labour",
+      "hours": "2",
+      "basis": "actual",
+      "state": "living",
+      "activity_role": "direct_production",
+      "value_status": "productive",
+      "source_status": "synthetic"
+    },
+    {
+      "component_id": "stored_transfer",
+      "label": "Stored labour transferred",
+      "hours": "3",
+      "basis": "actual",
+      "state": "stored_transferred",
+      "activity_role": "direct_production",
+      "value_status": "productive",
+      "source_status": "synthetic"
+    },
+    {
+      "component_id": "offshore_direct",
+      "label": "Offshore direct labour",
+      "hours": "4",
+      "basis": "actual",
+      "state": "living",
+      "activity_role": "direct_production",
+      "value_status": "productive",
+      "source_status": "synthetic"
+    },
+    {
+      "component_id": "reproductive",
+      "label": "Reproductive labour",
+      "hours": "5",
+      "basis": "actual",
+      "state": "living",
+      "activity_role": "care_reproduction",
+      "value_status": "reproductive_extended",
+      "source_status": "synthetic"
+    }
+  ],
+  "correspondence_rules": [
+    {
+      "rule_id": "uniform_low",
+      "label": "Uniform A",
+      "rule_type": "uniform",
+      "included_components": ["uk_direct", "stored_transfer", "offshore_direct", "reproductive"],
+      "rates_gbp_per_hour": {"all": "8"},
+      "source_status": "synthetic"
+    },
+    {
+      "rule_id": "uniform_high",
+      "label": "Uniform B",
+      "rule_type": "uniform",
+      "included_components": ["uk_direct", "stored_transfer", "offshore_direct", "reproductive"],
+      "rates_gbp_per_hour": {"all": "14"},
+      "source_status": "synthetic"
+    },
+    {
+      "rule_id": "differentiated_exclusion",
+      "label": "Differentiated C",
+      "rule_type": "component_specific",
+      "included_components": ["uk_direct", "stored_transfer", "offshore_direct", "reproductive"],
+      "rates_gbp_per_hour": {"uk_direct": "18", "stored_transfer": "10", "offshore_direct": "6", "reproductive": "0"},
+      "source_status": "synthetic"
+    },
+    {
+      "rule_id": "boundary_demo",
+      "label": "Boundary expansion",
+      "rule_type": "uniform_by_boundary",
+      "rates_gbp_per_hour": {"all": "12"},
+      "boundaries": [
+        {"boundary_id": "direct", "label": "UK direct", "included_components": ["uk_direct"]},
+        {"boundary_id": "stored", "label": "+ stored", "included_components": ["uk_direct", "stored_transfer"]},
+        {"boundary_id": "global", "label": "+ offshore", "included_components": ["uk_direct", "stored_transfer", "offshore_direct"]},
+        {"boundary_id": "reproduction", "label": "+ reproduction", "included_components": ["uk_direct", "stored_transfer", "offshore_direct", "reproductive"]}
+      ],
+      "source_status": "synthetic"
+    },
+    {
+      "rule_id": "actual_global_demo",
+      "label": "Actual global production genealogy",
+      "rule_type": "uniform",
+      "included_components": ["uk_direct", "stored_transfer", "offshore_direct"],
+      "rates_gbp_per_hour": {"all": "12"},
+      "source_status": "synthetic"
+    }
+  ],
+  "reproduction_techniques": [
+    {
+      "technique_id": "reproduction_r1",
+      "label": "Reproduction technique R1",
+      "hours": "6",
+      "basis": "reproduction",
+      "source_status": "synthetic",
+      "rate_gbp_per_hour": "12"
+    },
+    {
+      "technique_id": "reproduction_r2",
+      "label": "Reproduction technique R2",
+      "hours": "4",
+      "basis": "reproduction",
+      "source_status": "synthetic",
+      "rate_gbp_per_hour": "12"
+    }
+  ],
+  "market_price_bridge": {
+    "bridge_id": "synthetic_price_bridge",
+    "source_status": "synthetic",
+    "price_basis": "purchasers_price",
+    "observed_price_within_synthetic_world": "160",
+    "price_components": [
+      {"component_id": "basic", "label": "Basic price", "money": "112"},
+      {"component_id": "transport", "label": "Transport", "money": "16"},
+      {"component_id": "retail", "label": "Retail margin", "money": "24"},
+      {"component_id": "tax", "label": "Taxes", "money": "8"}
+    ],
+    "labour_rule_id": "actual_global_demo"
+  },
+  "claims_snapshots": [
+    {
+      "snapshot_id": "claims_t0",
+      "label": "Position T0",
+      "source_status": "synthetic",
+      "labour_rule_id": "actual_global_demo",
+      "debt_claim": "60",
+      "asset_valuation": "200"
+    },
+    {
+      "snapshot_id": "claims_t1",
+      "label": "Position T1",
+      "source_status": "synthetic",
+      "labour_rule_id": "actual_global_demo",
+      "debt_claim": "85",
+      "asset_valuation": "260"
+    }
+  ],
+  "expected_results": {
+    "same_labour": {
+      "uniform_low": {"hours": "14", "money": "112"},
+      "uniform_high": {"hours": "14", "money": "196"},
+      "differentiated_exclusion": {"hours": "14", "money": "90"}
+    },
+    "boundary": [
+      {"boundary_id": "direct", "hours": "2", "money": "24"},
+      {"boundary_id": "stored", "hours": "5", "money": "60"},
+      {"boundary_id": "global", "hours": "9", "money": "108"},
+      {"boundary_id": "reproduction", "hours": "14", "money": "168"}
+    ],
+    "reproduction": {
+      "actual_hours": "9",
+      "actual_money": "108",
+      "reproduction_r1_hours": "6",
+      "reproduction_r1_money": "72",
+      "reproduction_r2_hours": "4",
+      "reproduction_r2_money": "48"
+    },
+    "price_bridge": {"price": "160", "labour_money": "108", "gap": "52"},
+    "claims": {
+      "labour_hours": "9",
+      "production_money": "108",
+      "production_delta": "0",
+      "debt_delta": "25",
+      "asset_delta": "60"
+    }
+  }
+}

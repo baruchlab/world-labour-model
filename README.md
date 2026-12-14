@@ -8,7 +8,7 @@ The project's long-term aim is a real-time visual instrument for investigating h
 
 **Foundations stage. There is no executable simulation or visual application yet.**
 
-The repository contains normative modelling documents and the first labour-ledger implementation. The first empirical case is the UK food-reproduction and claims account for 2019. Observed and inferred historical values will remain distinguishable; synthetic closures will be used only for declared gaps and hypothetical branches.    
+The repository contains normative modelling documents and the first labour-ledger implementation. The first empirical case is the UK food-reproduction and claims account for 2019. Observed and inferred historical values will remain distinguishable; synthetic closures will be used only for declared gaps and hypothetical branches. The model represents economic reproduction; it does not observe the world economy live.
 
 ## Project purpose
 
@@ -50,6 +50,9 @@ The opening diagram places the monetary account beside the lived activity that m
 6. [ADR 0002: Transnational Reproduction, Labour–Nature Metabolism, and Structural Advantage](docs/decisions/0002-transnational-reproduction-and-structural-advantage.md)  
    Extends the case beyond territorial production and defines mechanism-specific, evidence-bearing assessments of inherited institutional advantage.
 
+7. [ADR 0003: Price–Labour Correspondence and Media Comparison](docs/decisions/0003-price-labour-correspondence-and-media-comparison.md)  
+   Defines observed prices, production-price models, monetary labour equivalents, correspondence deviations, and claims as separate objects with named theoretical lenses.
+
 These documents are contracts for subsequent implementation. Changes to their meaning should be reviewed explicitly rather than made incidentally while building visual components.
 
 ## Schema diagrams
@@ -85,6 +88,14 @@ Places the proposed food-chain labour genealogy and claims overlay beside real B
 [![UK 2019 conventional account and labour-time counter-model](docs/assets/diagrams/uk-food-2019-speculative-overview.svg)](docs/assets/diagrams/uk-food-2019-speculative-overview.svg)
 
 [Reading notes and sources](docs/scenarios/uk-food-2019-overview.md) · [Editable one-slide source](docs/diagrams/uk-food-2019-overview/uk-food-2019-overview.kanva.pptd)
+
+### 5. Speculative money–labour correspondence series
+
+Five synthetic experiments hold labour history fixed while changing monetary correspondence, expand the labour boundary, compare actual and reproduction time, construct a market-price bridge, and expand claims without new production. All quantities are synthetic and reconcile to machine-readable scenario inputs.
+
+[![Speculative money–labour correspondence series](docs/assets/diagrams/uk-food-2019-correspondence/01-same-labour-different-money.svg)](docs/assets/diagrams/uk-food-2019-correspondence/01-same-labour-different-money.svg)
+
+[Reading notes, parameters, and all five plates](docs/scenarios/uk-food-2019-correspondence.md) · [Editable five-page deck](docs/diagrams/uk-food-2019-correspondence/uk-food-2019-correspondence.kanva.pptd)
 
 ## Ledger implementation
 
@@ -158,6 +169,7 @@ The first implementation uses TypeScript across the ledger and test suite. The s
   - [x] UK 2019 empirical scenario contract
   - [x] Conventional-accounting comparison framework
   - [x] Transnational reproduction, labour–nature metabolism, and structural-advantage decision record
+  - [x] Price–labour correspondence and media-comparison decision record
 - **M1 — Labour ledger**
   - [x] Minimal labour-quantity and core-event schema
   - [ ] Append-only event store and correction semantics
@@ -166,6 +178,8 @@ The first implementation uses TypeScript across the ledger and test suite. The s
 - **M2 — Simulation engine**
   - [ ] Deterministic ticks, snapshots, replay, and scenario branches
 - **M3 — Visual vertical slice**
+  - [x] Static synthetic price–labour correspondence series
+  - [ ] Interactive correspondence and boundary controls
   - [ ] Labour metabolism
   - [ ] Financial-claims overlay
   - [ ] Labour-genealogy inspection

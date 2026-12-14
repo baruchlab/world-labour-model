@@ -2,8 +2,8 @@
 
 **Scenario ID:** `uk-food-2019`  
 **Status:** Contract approved; no empirical dataset imported yet  
-**Version:** 0.4  
-**Date:** 2026-12-12  
+**Version:** 0.5  
+**Date:** 2026-12-14  
 **Parent charter:** [`../charter.md`](../charter.md)  
 **Comparison rules:** [`../conventional-comparison.md`](../conventional-comparison.md)
 
@@ -32,6 +32,14 @@ The eight-slide deck develops the comparison through global scope, labour geneal
 This discussion plate compares the proposed accounting structure with real BBC-reported forecast and ONS national-accounting comparators. Its percentages describe the **whole UK economy**, not the food chain. All case-study labour values remain pending empirical ingestion; no quantitative labour-time result is asserted.
 
 [Reading notes and full sources](uk-food-2019-overview.md) · [Full-resolution SVG](../assets/diagrams/uk-food-2019-speculative-overview.svg) · [Editable diagram source](../diagrams/uk-food-2019-overview/uk-food-2019-overview.kanva.pptd)
+
+### Speculative correspondence series
+
+Five additional plates demonstrate monetary-expression rules, expanding labour boundaries, actual-versus-reproduction time, a synthetic market-price bridge, and claims expansion with production fixed. They use a synthetic reference food basket and no imported empirical labour or price dataset.
+
+[![Speculative money–labour correspondence series](../assets/diagrams/uk-food-2019-correspondence/01-same-labour-different-money.svg)](../assets/diagrams/uk-food-2019-correspondence/01-same-labour-different-money.svg)
+
+[Scenario parameters, results, and all five plates](uk-food-2019-correspondence.md) · [Editable correspondence deck](../diagrams/uk-food-2019-correspondence/uk-food-2019-correspondence.kanva.pptd) · [ADR 0003](../decisions/0003-price-labour-correspondence-and-media-comparison.md)
 
 ## 2. Scenario identity and accounting period
 

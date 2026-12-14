@@ -1,0 +1,821 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 28
+  - 1100
+  - 16.25
+  content:
+    text: 02  /  ACCOUNTING BOUNDARY
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 1380
+  - 28
+  - 148
+  - 16.25
+  content:
+    text: 02 / 05
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 70
+  - 1220
+  - 46.25
+  content:
+    text: What counts as the economy?
+    fontSize: 37
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-4
+  elementType: text
+  bounds:
+  - 72
+  - 125
+  - 1270
+  - 21.25
+  content:
+    text: One synthetic £12/hour correspondence is held constant while the labour boundary expands.
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-5
+  elementType: shape
+  bounds:
+  - 1320
+  - 70
+  - 208
+  - 36
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1.2
+    color: '#96701F'
+- elementId: text-6
+  elementType: text
+  bounds:
+  - 1330
+  - 79
+  - 188
+  - 15.0
+  content:
+    text: SYNTHETIC SCENARIO
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-7
+  elementType: line
+  bounds:
+  - 72
+  - 166
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: text-8
+  elementType: text
+  bounds:
+  - 72
+  - 194
+  - 1456
+  - 16.25
+  content:
+    text: CUMULATIVE BOUNDARIES  ·  EACH COMPONENT ENTERS ONCE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-9
+  elementType: text
+  bounds:
+  - 92
+  - 232
+  - 280
+  - 17.5
+  content:
+    text: UK DIRECT
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 92
+  - 272
+  - 280
+  - 52.5
+  content:
+    text: 2 h
+    fontSize: 42
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-11
+  elementType: shape
+  bounds:
+  - 92
+  - 644
+  - 180
+  - 56
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#EADBD2'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1.1
+    color: '#A94E32'
+- elementId: shape-12
+  elementType: shape
+  bounds:
+  - 290
+  - 644
+  - 86
+  - 56
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  adjustments:
+  - 12000
+  border:
+    style: dash
+    width: 1.1
+    color: '#96701F'
+- elementId: text-13
+  elementType: text
+  bounds:
+  - 286
+  - 604
+  - 100
+  - 31.25
+  content:
+    text: £24
+    fontSize: 25
+    fontFamily: Arial
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-14
+  elementType: text
+  bounds:
+  - 92
+  - 716
+  - 180
+  - 13.75
+  content:
+    text: LABOUR HOURS
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-15
+  elementType: text
+  bounds:
+  - 286
+  - 716
+  - 100
+  - 13.75
+  content:
+    text: MONEY
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-16
+  elementType: line
+  bounds:
+  - 392
+  - 484
+  - 44
+  - 1
+  viewBox:
+  - 44
+  - 1
+  points: 0,0 44,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: dash
+    width: 2
+    color: '#96701F'
+- elementId: text-17
+  elementType: text
+  bounds:
+  - 456
+  - 232
+  - 280
+  - 17.5
+  content:
+    text: + STORED
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 456
+  - 272
+  - 280
+  - 52.5
+  content:
+    text: 5 h
+    fontSize: 42
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-19
+  elementType: shape
+  bounds:
+  - 456
+  - 560
+  - 180
+  - 140
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#D8AA94'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1.1
+    color: '#A94E32'
+- elementId: shape-20
+  elementType: shape
+  bounds:
+  - 654
+  - 560
+  - 86
+  - 140
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  adjustments:
+  - 12000
+  border:
+    style: dash
+    width: 1.1
+    color: '#96701F'
+- elementId: text-21
+  elementType: text
+  bounds:
+  - 650
+  - 520
+  - 100
+  - 31.25
+  content:
+    text: £60
+    fontSize: 25
+    fontFamily: Arial
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-22
+  elementType: text
+  bounds:
+  - 456
+  - 716
+  - 180
+  - 13.75
+  content:
+    text: LABOUR HOURS
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 650
+  - 716
+  - 100
+  - 13.75
+  content:
+    text: MONEY
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-24
+  elementType: line
+  bounds:
+  - 756
+  - 484
+  - 44
+  - 1
+  viewBox:
+  - 44
+  - 1
+  points: 0,0 44,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: dash
+    width: 2
+    color: '#96701F'
+- elementId: text-25
+  elementType: text
+  bounds:
+  - 820
+  - 232
+  - 280
+  - 17.5
+  content:
+    text: + OFFSHORE
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-26
+  elementType: text
+  bounds:
+  - 820
+  - 272
+  - 280
+  - 52.5
+  content:
+    text: 9 h
+    fontSize: 42
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-27
+  elementType: shape
+  bounds:
+  - 820
+  - 448
+  - 180
+  - 252
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#BE7759'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1.1
+    color: '#A94E32'
+- elementId: shape-28
+  elementType: shape
+  bounds:
+  - 1018
+  - 448
+  - 86
+  - 252
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  adjustments:
+  - 12000
+  border:
+    style: dash
+    width: 1.1
+    color: '#96701F'
+- elementId: text-29
+  elementType: text
+  bounds:
+  - 1014
+  - 408
+  - 100
+  - 31.25
+  content:
+    text: £108
+    fontSize: 25
+    fontFamily: Arial
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-30
+  elementType: text
+  bounds:
+  - 820
+  - 716
+  - 180
+  - 13.75
+  content:
+    text: LABOUR HOURS
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-31
+  elementType: text
+  bounds:
+  - 1014
+  - 716
+  - 100
+  - 13.75
+  content:
+    text: MONEY
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-32
+  elementType: line
+  bounds:
+  - 1120
+  - 484
+  - 44
+  - 1
+  viewBox:
+  - 44
+  - 1
+  points: 0,0 44,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: dash
+    width: 2
+    color: '#96701F'
+- elementId: text-33
+  elementType: text
+  bounds:
+  - 1184
+  - 232
+  - 280
+  - 17.5
+  content:
+    text: + REPRODUCTION
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-34
+  elementType: text
+  bounds:
+  - 1184
+  - 272
+  - 280
+  - 52.5
+  content:
+    text: 14 h
+    fontSize: 42
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-35
+  elementType: shape
+  bounds:
+  - 1184
+  - 308
+  - 180
+  - 392
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#A94E32'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1.1
+    color: '#A94E32'
+- elementId: shape-36
+  elementType: shape
+  bounds:
+  - 1382
+  - 308
+  - 86
+  - 392
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  adjustments:
+  - 12000
+  border:
+    style: dash
+    width: 1.1
+    color: '#96701F'
+- elementId: text-37
+  elementType: text
+  bounds:
+  - 1378
+  - 268
+  - 100
+  - 31.25
+  content:
+    text: £168
+    fontSize: 25
+    fontFamily: Arial
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-38
+  elementType: text
+  bounds:
+  - 1184
+  - 716
+  - 180
+  - 13.75
+  content:
+    text: LABOUR HOURS
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-39
+  elementType: text
+  bounds:
+  - 1378
+  - 716
+  - 100
+  - 13.75
+  content:
+    text: MONEY
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-40
+  elementType: shape
+  bounds:
+  - 72
+  - 754
+  - 1456
+  - 48
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-41
+  elementType: text
+  bounds:
+  - 96
+  - 767
+  - 1408
+  - 16.25
+  content:
+    text: DERIVED MONEY  =  CUMULATIVE ACTUAL HOURS  ×  SYNTHETIC £12/h     ·     reproductive hours enter the extended account, not automatically strict commodity value
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-42
+  elementType: line
+  bounds:
+  - 72
+  - 824
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-43
+  elementType: text
+  bounds:
+  - 72
+  - 840
+  - 1456
+  - 15.0
+  content:
+    text: 'Source: correspondence-scenarios.json · boundary_demo · synthetic £12/h; labour totals 2 h, 5 h, 9 h and 14 h.'
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-44
+  elementType: text
+  bounds:
+  - 72
+  - 866
+  - 1456
+  - 13.75
+  content:
+    text: SYNTHETIC LABOUR + SYNTHETIC CORRESPONDENCE  ·  NOT A UK LABOUR-VALUE ESTIMATE
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top

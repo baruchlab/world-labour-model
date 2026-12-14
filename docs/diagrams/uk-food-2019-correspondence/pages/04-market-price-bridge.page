@@ -1,0 +1,774 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 28
+  - 1100
+  - 16.25
+  content:
+    text: 04  /  MARKET-PRICE BRIDGE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 1380
+  - 28
+  - 148
+  - 16.25
+  content:
+    text: 04 / 05
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 70
+  - 1220
+  - 46.25
+  content:
+    text: A market price is not a direct reading of labour.
+    fontSize: 37
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-4
+  elementType: text
+  bounds:
+  - 72
+  - 125
+  - 1270
+  - 21.25
+  content:
+    text: Two synthetic monetary constructions are built independently, then compared for the same reference basket.
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-5
+  elementType: shape
+  bounds:
+  - 1320
+  - 70
+  - 208
+  - 36
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1.2
+    color: '#96701F'
+- elementId: text-6
+  elementType: text
+  bounds:
+  - 1330
+  - 79
+  - 188
+  - 15.0
+  content:
+    text: SYNTHETIC SCENARIO
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-7
+  elementType: line
+  bounds:
+  - 72
+  - 166
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: shape-8
+  elementType: shape
+  bounds:
+  - 72
+  - 198
+  - 650
+  - 574
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#DEE7EA'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1.4
+    color: '#355F78'
+- elementId: text-9
+  elementType: text
+  bounds:
+  - 102
+  - 224
+  - 590
+  - 16.25
+  content:
+    text: SYNTHETIC PURCHASERS' PRICE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 102
+  - 264
+  - 590
+  - 67.5
+  content:
+    text: £160
+    fontSize: 54
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-11
+  elementType: text
+  bounds:
+  - 102
+  - 334
+  - 590
+  - 18.75
+  content:
+    text: market-price object inside the synthetic world
+    fontSize: 15
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-12
+  elementType: shape
+  bounds:
+  - 102
+  - 390
+  - 399
+  - 64
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#355F78'
+  border:
+    style: solid
+    width: 1
+    color: '#F4F0E6'
+- elementId: shape-13
+  elementType: shape
+  bounds:
+  - 501
+  - 390
+  - 57
+  - 64
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#5E7E92'
+  border:
+    style: solid
+    width: 1
+    color: '#F4F0E6'
+- elementId: shape-14
+  elementType: shape
+  bounds:
+  - 558
+  - 390
+  - 86
+  - 64
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#89A1AE'
+  border:
+    style: solid
+    width: 1
+    color: '#F4F0E6'
+- elementId: shape-15
+  elementType: shape
+  bounds:
+  - 644
+  - 390
+  - 28
+  - 64
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#B4C2C8'
+  border:
+    style: solid
+    width: 1
+    color: '#F4F0E6'
+- elementId: shape-16
+  elementType: shape
+  bounds:
+  - 104
+  - 494
+  - 16
+  - 16
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#355F78'
+  adjustments:
+  - 12000
+- elementId: text-17
+  elementType: text
+  bounds:
+  - 136
+  - 492
+  - 340
+  - 20.0
+  content:
+    text: Basic price
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 540
+  - 492
+  - 130
+  - 21.25
+  content:
+    text: £112
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: shape-19
+  elementType: shape
+  bounds:
+  - 104
+  - 542
+  - 16
+  - 16
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#5E7E92'
+  adjustments:
+  - 12000
+- elementId: text-20
+  elementType: text
+  bounds:
+  - 136
+  - 540
+  - 340
+  - 20.0
+  content:
+    text: Transport
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-21
+  elementType: text
+  bounds:
+  - 540
+  - 540
+  - 130
+  - 21.25
+  content:
+    text: £16
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: shape-22
+  elementType: shape
+  bounds:
+  - 104
+  - 590
+  - 16
+  - 16
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#89A1AE'
+  adjustments:
+  - 12000
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 136
+  - 588
+  - 340
+  - 20.0
+  content:
+    text: Retail margin
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-24
+  elementType: text
+  bounds:
+  - 540
+  - 588
+  - 130
+  - 21.25
+  content:
+    text: £24
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: shape-25
+  elementType: shape
+  bounds:
+  - 104
+  - 638
+  - 16
+  - 16
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#B4C2C8'
+  adjustments:
+  - 12000
+- elementId: text-26
+  elementType: text
+  bounds:
+  - 136
+  - 636
+  - 340
+  - 20.0
+  content:
+    text: Taxes
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-27
+  elementType: text
+  bounds:
+  - 540
+  - 636
+  - 130
+  - 21.25
+  content:
+    text: £8
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-28
+  elementType: text
+  bounds:
+  - 102
+  - 704
+  - 570
+  - 18.75
+  content:
+    text: 112 + 16 + 24 + 8 = £160
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-29
+  elementType: shape
+  bounds:
+  - 850
+  - 198
+  - 678
+  - 574
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  adjustments:
+  - 12000
+  border:
+    style: dash
+    width: 1.4
+    color: '#96701F'
+- elementId: text-30
+  elementType: text
+  bounds:
+  - 880
+  - 224
+  - 618
+  - 16.25
+  content:
+    text: DERIVED MONETARY LABOUR EQUIVALENT
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-31
+  elementType: text
+  bounds:
+  - 880
+  - 278
+  - 618
+  - 30.0
+  content:
+    text: 9 actual h  ×  £12/h
+    fontSize: 24
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-32
+  elementType: text
+  bounds:
+  - 880
+  - 330
+  - 618
+  - 65.0
+  content:
+    text: = £108
+    fontSize: 52
+    fontFamily: Arial
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-33
+  elementType: line
+  bounds:
+  - 880
+  - 416
+  - 618
+  - 1
+  viewBox:
+  - 618
+  - 1
+  points: 0,0 618,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#B9B8AC'
+- elementId: text-34
+  elementType: text
+  bounds:
+  - 880
+  - 448
+  - 618
+  - 15.0
+  content:
+    text: COMPATIBLE MONETARY COMPARISON
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-35
+  elementType: text
+  bounds:
+  - 880
+  - 490
+  - 618
+  - 40.0
+  content:
+    text: £160  −  £108  =  £52
+    fontSize: 32
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-36
+  elementType: shape
+  bounds:
+  - 880
+  - 556
+  - 618
+  - 76
+  shapeName: roundRect
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  adjustments:
+  - 12000
+  border:
+    style: solid
+    width: 1.1
+    color: '#96701F'
+- elementId: text-37
+  elementType: text
+  bounds:
+  - 906
+  - 572
+  - 566
+  - 22.5
+  content:
+    text: £52 correspondence gap — a question to explain,
+    fontSize: 18
+    fontFamily: Arial
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-38
+  elementType: text
+  bounds:
+  - 906
+  - 602
+  - 566
+  - 20.0
+  content:
+    text: not an automatic labour or value transfer.
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-39
+  elementType: text
+  bounds:
+  - 880
+  - 674
+  - 618
+  - 17.5
+  content:
+    text: Investigate distribution · market power · scarcity · demand · coverage
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-40
+  elementType: line
+  bounds:
+  - 736
+  - 480
+  - 88
+  - 1
+  viewBox:
+  - 88
+  - 1
+  points: 0,0 88,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: dash
+    width: 2
+    color: '#96701F'
+- elementId: line-41
+  elementType: line
+  bounds:
+  - 72
+  - 824
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-42
+  elementType: text
+  bounds:
+  - 72
+  - 840
+  - 1456
+  - 15.0
+  content:
+    text: 'Source: correspondence-scenarios.json · synthetic_price_bridge · price and labour equivalent are synthetic; no empirical UK gap is asserted.'
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-43
+  elementType: text
+  bounds:
+  - 72
+  - 866
+  - 1456
+  - 13.75
+  content:
+    text: SYNTHETIC LABOUR + SYNTHETIC CORRESPONDENCE  ·  NOT A UK LABOUR-VALUE ESTIMATE
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
