@@ -6,9 +6,9 @@ The project's long-term aim is a real-time visual instrument for investigating h
 
 ## Project status
 
-**Foundations stage. There is no executable simulation or visual application yet.**
+**Foundations stage. The first interactive correspondence prototype is available; there is no executable economic simulation yet.**
 
-The repository contains normative modelling documents and the first labour-ledger implementation. The first empirical case is the UK food-reproduction and claims account for 2019. Observed and inferred historical values will remain distinguishable; synthetic closures will be used only for declared gaps and hypothetical branches. The model represents economic reproduction; it does not observe the world economy live.
+The repository contains normative modelling documents, the first labour-ledger implementation, and a synthetic correspondence interface under `packages/web`. The first empirical case is the UK food-reproduction and claims account for 2019. Observed and inferred historical values will remain distinguishable; synthetic closures will be used only for declared gaps and hypothetical branches. The model represents economic reproduction; it does not observe the world economy live.
 
 ## Project purpose
 
@@ -97,6 +97,16 @@ Five synthetic experiments hold labour history fixed while changing monetary cor
 
 [Reading notes, parameters, and all five plates](docs/scenarios/uk-food-2019-correspondence.md) · [Editable five-page deck](docs/diagrams/uk-food-2019-correspondence/uk-food-2019-correspondence.kanva.pptd)
 
+## Interactive correspondence prototype
+
+The [prototype source and run instructions](packages/web/README.md) implement labour-boundary and correspondence controls, component-level provenance inspection, exact live formulas, account export, actual/reproduction comparison, a price bridge, and a separate claims overlay. All displayed values derive from the validated synthetic scenario; no empirical dataset or historical time axis has been added.
+
+```bash
+cd packages/web
+npm install
+npm run dev
+```
+
 ## Ledger implementation
 
 The TypeScript source under `packages/ledger` currently provides:
@@ -111,7 +121,7 @@ The TypeScript source under `packages/ledger` currently provides:
 - claim and natural-condition neutrality checks;
 - actual-labour summaries for future visual queries.
 
-The implementation does **not** yet provide a mutable append-only store, simulation engine, capital-transfer algorithms, or visual application. Corrections have an event schema, but reversal and supersession semantics remain to be implemented.
+The ledger implementation does **not** yet provide a mutable append-only store, simulation engine, or capital-transfer algorithms. Corrections have an event schema, but reversal and supersession semantics remain to be implemented. The visual prototype reads the synthetic scenario directly; it is not yet connected to ledger-event queries.
 
 ```bash
 npm install
@@ -179,10 +189,11 @@ The first implementation uses TypeScript across the ledger and test suite. The s
   - [ ] Deterministic ticks, snapshots, replay, and scenario branches
 - **M3 — Visual vertical slice**
   - [x] Static synthetic price–labour correspondence series
-  - [ ] Interactive correspondence and boundary controls
+  - [x] Interactive correspondence and boundary controls
   - [ ] Labour metabolism
-  - [ ] Financial-claims overlay
-  - [ ] Labour-genealogy inspection
+  - [x] Synthetic financial-claims overlay
+  - [x] Synthetic component-level labour-genealogy and provenance inspection
+  - [ ] Event-level genealogy queries connected to the persistent ledger
 - **M4 — Empirical historical accounting and conventional comparison**
   - [ ] UK 2019 source manifests, frozen extracts, and event importers
   - [ ] UK 2019 static labour, natural-condition, and claims outputs

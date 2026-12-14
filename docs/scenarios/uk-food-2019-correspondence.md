@@ -119,6 +119,10 @@ The validator uses decimal arithmetic and checks:
 
 It exports 19 display rows to `correspondence-results.csv`.
 
-## 9. Next stage
+## 9. Interactive prototype
 
-The static series provides the candidates for an interactive interface. The first interactive view should expose correspondence and boundary controls, show the formula behind each result, and preserve separate monetary and labour units. It should not add a time axis until adjacent-year evidence or an explicit simulation supplies one.
+The first interactive prototype is implemented under [`packages/web`](../../packages/web/README.md). It exposes nested labour-boundary controls, preset and adjustable correspondence coefficients, component-level classifications and provenance, exact live formulas, and JSON account export. Separate views compare actual and reproduction labour, calculate the compatible monetary price gap under the active account, and inspect claims without changing production.
+
+All outputs derive from the validated synthetic scenario. Monetary and labour units remain separate, actual hours remain immutable, and no historical time axis has been added. The production build and browser interaction checks pass at 375, 768, 1024, and 1440 pixels, with no console errors, failed responses, or horizontal overflow.
+
+The prototype currently demonstrates correspondence mechanics rather than implementing every theoretical lens in ADR 0003. The next interface iteration should connect these controls to ledger-event queries and source manifests, add explicitly named interpretation lenses and scenario branches, and introduce playback only when adjacent-year evidence or an actual simulation drives it.
