@@ -8,7 +8,7 @@ The project's long-term aim is a real-time visual instrument for investigating h
 
 **Foundations stage. There is no executable simulation or visual application yet.**
 
-The repository contains normative modelling documents and the first labour-ledger implementation. The first empirical case is the UK food-reproduction and claims account for 2019. Observed and inferred historical values will remain distinguishable; synthetic closures will be used only for declared gaps and hypothetical branches. The model represents economic reproduction; it does not observe the world economy live.
+The repository contains normative modelling documents and the first labour-ledger implementation. The first empirical case is the UK food-reproduction and claims account for 2019. Observed and inferred historical values will remain distinguishable; synthetic closures will be used only for declared gaps and hypothetical branches.    
 
 ## Project purpose
 
