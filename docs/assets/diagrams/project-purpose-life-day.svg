@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Seeing the whole economy: monetary account and human life-day</title>
+<desc id="desc">Project purpose diagram connecting monetary records with lived human activity, social reproduction, natural conditions and claims.</desc>
+<defs><marker id="ar-blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355F78"/></marker><marker id="ar-rust" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#A94E32"/></marker><marker id="ar-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4E6D50"/></marker><marker id="ar-violet" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#67547D"/></marker></defs>
+<rect width="1600" height="900" fill="#F4F0E6"/>
+<text x="72" y="43" fill="#A94E32" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.4" text-anchor="start">WORLD LABOUR MODEL  /  PROJECT PURPOSE</text>
+<text x="1528" y="43" fill="#647069" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="0" text-anchor="end">01 / 01</text>
+<text x="72" y="118" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="0" text-anchor="start">Seeing the whole economy</text>
+<text x="72" y="164" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" letter-spacing="0" text-anchor="start">Two accounts of the same world: what money records, and what makes human life possible.</text>
+<polyline points="72,190 1528,190" fill="none" stroke="#1D2925" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="72" y="230" width="450" height="410" rx="8" fill="#DCE5E9" stroke="#355F78" stroke-width="1.5"/>
+<text x="100" y="267" fill="#355F78" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.4" text-anchor="start">THE MONETARY ACCOUNT</text>
+<text x="100" y="352" fill="#355F78" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="0" text-anchor="start">$ / £</text>
+<text x="104" y="413" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Output, income and expenditure</text>
+<text x="104" y="455" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Wages, debt and asset values</text>
+<text x="104" y="497" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Productivity and financial claims</text>
+<polyline points="100,534 494,534" fill="none" stroke="#355F78" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="572" fill="#355F78" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">What was produced, earned,</text>
+<text x="100" y="604" fill="#355F78" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">spent and owed?</text>
+<rect x="1078" y="230" width="450" height="410" rx="8" fill="#E8D2C5" stroke="#A94E32" stroke-width="1.5"/>
+<text x="1106" y="267" fill="#A94E32" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.4" text-anchor="start">THE LIVED REPRODUCTION ACCOUNT</text>
+<text x="1106" y="352" fill="#A94E32" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="0" text-anchor="start">24h</text>
+<text x="1110" y="413" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Work, care, rest and recovery</text>
+<text x="1110" y="455" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Food, housing and other people’s labour</text>
+<text x="1110" y="497" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Nature, capacity and future requirements</text>
+<polyline points="1106,534 1500,534" fill="none" stroke="#A94E32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1106" y="572" fill="#A94E32" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">What made this day possible—</text>
+<text x="1106" y="604" fill="#A94E32" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">and can there be another?</text>
+<rect x="622" y="310" width="356" height="250" rx="42" fill="#FBF9F3" stroke="#1D2925" stroke-width="1.8"/>
+<text x="664" y="347" fill="#647069" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.4" text-anchor="start">THE ORGANISING FIGURE</text>
+<text x="800.0" y="410" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="0" text-anchor="middle">ONE HUMAN</text>
+<text x="800.0" y="456" fill="#A94E32" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" letter-spacing="0" text-anchor="middle">LIFE-DAY</text>
+<text x="800.0" y="498" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="middle">socially reproduced</text>
+<text x="800.0" y="529" fill="#67547D" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle">labour power ≠ actual labour</text>
+<polyline points="622,356 522,356" fill="none" stroke="#355F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-blue)"/>
+<text x="572.0" y="315" fill="#355F78" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle">access</text>
+<text x="572.0" y="334" fill="#355F78" font-family="'Courier New', monospace" font-size="12" font-weight="400" letter-spacing="0" text-anchor="middle">$ / claims</text>
+<polyline points="522,510 622,510" fill="none" stroke="#355F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-blue)"/>
+<text x="572.0" y="539" fill="#355F78" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle">work →</text>
+<text x="572.0" y="560" fill="#355F78" font-family="'Courier New', monospace" font-size="12" font-weight="400" letter-spacing="0" text-anchor="middle">output</text>
+<polyline points="978,356 1078,356" fill="none" stroke="#A94E32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-rust)"/>
+<text x="1028.0" y="315" fill="#A94E32" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle">capacity</text>
+<text x="1028.0" y="334" fill="#A94E32" font-family="'Courier New', monospace" font-size="12" font-weight="400" letter-spacing="0" text-anchor="middle">reproduced</text>
+<polyline points="1078,510 978,510" fill="none" stroke="#A94E32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-rust)"/>
+<text x="1028.0" y="539" fill="#A94E32" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle">care + work</text>
+<text x="1028.0" y="560" fill="#A94E32" font-family="'Courier New', monospace" font-size="12" font-weight="400" letter-spacing="0" text-anchor="middle">actual life</text>
+<rect x="614" y="222" width="372" height="44" rx="6" fill="#DCE4D5" stroke="#4E6D50" stroke-width="1"/>
+<text x="800.0" y="247" fill="#4E6D50" font-family="'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="0" text-anchor="middle">OTHER LIFE-DAYS + NATURAL CONDITIONS</text>
+<polyline points="800,266 800,310" fill="none" stroke="#4E6D50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="614" y="594" width="372" height="44" rx="6" fill="#E2DCE8" stroke="#67547D" stroke-width="1"/>
+<text x="800.0" y="619" fill="#67547D" font-family="'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="0" text-anchor="middle">UK + OFFSHORE / PAID + UNPAID</text>
+<rect x="72" y="694" width="1456" height="112" rx="6" fill="#1D2925"/>
+<text x="102" y="741" fill="#FBF9F3" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="0" text-anchor="start">Our purpose: connect the two accounts.</text>
+<text x="102" y="776" fill="#FBF9F3" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Trace output to living and stored labour, human reproduction, natural conditions and claims—without turning life into money.</text>
+<polyline points="72,834 1528,834" fill="none" stroke="#B9B8AC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="862" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start">No quantities asserted in this diagram. Human worth is not measured by labour supplied; unknown activity is a visible gap, not zero.</text>
+<text x="72" y="885" fill="#A94E32" font-family="'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="0" text-anchor="start">MONEY IS A RECORD AND A CLAIM  /  HUMAN ACTIVITY IS LIVED AND REPRODUCED  /  THE MODEL LINKS THEM</text>
+</svg>

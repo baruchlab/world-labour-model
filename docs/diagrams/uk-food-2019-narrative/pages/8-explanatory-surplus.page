@@ -1,0 +1,777 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 28
+  - 1200
+  - 17.55
+  content:
+    text: 07  /  SYNTHESIS + EVIDENCE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 1400
+  - 28
+  - 128
+  - 17.55
+  content:
+    text: 08 / 08
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 66
+  - 1456
+  - 52
+  content:
+    text: The explanatory surplus — including structural position.
+    fontSize: 37
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-4
+  elementType: text
+  bounds:
+  - 72
+  - 127
+  - 1456
+  - 25
+  content:
+    text: Monetary accounts remain necessary; the counter-model adds global reproduction, metabolism and institutional incidence
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-5
+  elementType: line
+  bounds:
+  - 72
+  - 170
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: text-6
+  elementType: text
+  bounds:
+  - 84
+  - 194
+  - 326
+  - 17.55
+  content:
+    text: QUESTION
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-7
+  elementType: text
+  bounds:
+  - 454
+  - 194
+  - 428
+  - 17.55
+  content:
+    text: STANDARD AGGREGATE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-8
+  elementType: text
+  bounds:
+  - 926
+  - 194
+  - 590
+  - 17.55
+  content:
+    text: COUNTER-MODEL ADDS
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-9
+  elementType: shape
+  bounds:
+  - 72
+  - 226
+  - 1456
+  - 50
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FBF9F3'
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 84
+  - 241
+  - 326
+  - 20.25
+  content:
+    text: Labour
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-11
+  elementType: text
+  bounds:
+  - 454
+  - 241
+  - 428
+  - 18.900000000000002
+  content:
+    text: GVA per declared hour
+    fontSize: 14
+    fontFamily: Arial
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-12
+  elementType: text
+  bounds:
+  - 926
+  - 241
+  - 578
+  - 18.900000000000002
+  content:
+    text: UK + offshore direct, allocated and stored genealogy
+    fontSize: 14
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-13
+  elementType: shape
+  bounds:
+  - 72
+  - 280
+  - 1456
+  - 50
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#ECE9DF'
+- elementId: text-14
+  elementType: text
+  bounds:
+  - 84
+  - 295
+  - 326
+  - 20.25
+  content:
+    text: Capital
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-15
+  elementType: text
+  bounds:
+  - 454
+  - 295
+  - 428
+  - 18.900000000000002
+  content:
+    text: Consumption of fixed capital £
+    fontSize: 14
+    fontFamily: Arial
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-16
+  elementType: text
+  bounds:
+  - 926
+  - 295
+  - 578
+  - 18.900000000000002
+  content:
+    text: Vintage transfer + immutable actual history
+    fontSize: 14
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-17
+  elementType: shape
+  bounds:
+  - 72
+  - 334
+  - 1456
+  - 50
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FBF9F3'
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 84
+  - 349
+  - 326
+  - 20.25
+  content:
+    text: Reproduction
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-19
+  elementType: text
+  bounds:
+  - 454
+  - 349
+  - 428
+  - 18.900000000000002
+  content:
+    text: Core production boundary
+    fontSize: 14
+    fontFamily: Arial
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-20
+  elementType: text
+  bounds:
+  - 926
+  - 349
+  - 578
+  - 18.900000000000002
+  content:
+    text: Transnational paid / unpaid reproductive relations
+    fontSize: 14
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-21
+  elementType: shape
+  bounds:
+  - 72
+  - 388
+  - 1456
+  - 50
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#ECE9DF'
+- elementId: text-22
+  elementType: text
+  bounds:
+  - 84
+  - 403
+  - 326
+  - 20.25
+  content:
+    text: Nature
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 454
+  - 403
+  - 428
+  - 18.900000000000002
+  content:
+    text: Monetary output and asset values
+    fontSize: 14
+    fontFamily: Arial
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-24
+  elementType: text
+  bounds:
+  - 926
+  - 403
+  - 578
+  - 18.900000000000002
+  content:
+    text: Metabolic transformation + required / avoided labour
+    fontSize: 14
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-25
+  elementType: shape
+  bounds:
+  - 72
+  - 442
+  - 1456
+  - 50
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FBF9F3'
+- elementId: text-26
+  elementType: text
+  bounds:
+  - 84
+  - 457
+  - 326
+  - 20.25
+  content:
+    text: Claims
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-27
+  elementType: text
+  bounds:
+  - 454
+  - 457
+  - 428
+  - 18.900000000000002
+  content:
+    text: Financial stocks and revaluations £
+    fontSize: 14
+    fontFamily: Arial
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-28
+  elementType: text
+  bounds:
+  - 926
+  - 457
+  - 578
+  - 18.900000000000002
+  content:
+    text: Claims linked to output, labour and distribution
+    fontSize: 14
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-29
+  elementType: shape
+  bounds:
+  - 72
+  - 496
+  - 1456
+  - 50
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#ECE9DF'
+- elementId: text-30
+  elementType: text
+  bounds:
+  - 84
+  - 511
+  - 326
+  - 20.25
+  content:
+    text: Structural position
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-31
+  elementType: text
+  bounds:
+  - 454
+  - 511
+  - 428
+  - 18.900000000000002
+  content:
+    text: Cross-border prices and income flows
+    fontSize: 14
+    fontFamily: Arial
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-32
+  elementType: text
+  bounds:
+  - 926
+  - 511
+  - 578
+  - 18.900000000000002
+  content:
+    text: Inherited mechanisms + group incidence + causal gaps
+    fontSize: 14
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-33
+  elementType: shape
+  bounds:
+  - 72
+  - 550
+  - 1456
+  - 50
+  shapeName: rect
+  fill:
+    type: solid
+    color: '#FBF9F3'
+- elementId: text-34
+  elementType: text
+  bounds:
+  - 84
+  - 565
+  - 326
+  - 20.25
+  content:
+    text: Evidence
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-35
+  elementType: text
+  bounds:
+  - 454
+  - 565
+  - 428
+  - 18.900000000000002
+  content:
+    text: Published totals and definitions
+    fontSize: 14
+    fontFamily: Arial
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-36
+  elementType: text
+  bounds:
+  - 926
+  - 565
+  - 578
+  - 18.900000000000002
+  content:
+    text: Events + provenance + open gaps + branches
+    fontSize: 14
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-37
+  elementType: shape
+  bounds:
+  - 72
+  - 626
+  - 1456
+  - 58
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  border:
+    style: solid
+    width: 1
+    color: '#96701F'
+- elementId: text-38
+  elementType: text
+  bounds:
+  - 92
+  - 641
+  - 1416
+  - 17.55
+  content:
+    text: 'NEXT: freeze sources → trace global labour + material flows → map mechanisms → identify incidence → retain causal gaps'
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-39
+  elementType: shape
+  bounds:
+  - 72
+  - 724
+  - 1456
+  - 100
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#1D2925'
+- elementId: text-40
+  elementType: text
+  bounds:
+  - 102
+  - 744
+  - 1396
+  - 30
+  content:
+    text: Not a generic colonialism premium. An inspectable account of reproduction and power.
+    fontSize: 21
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-41
+  elementType: text
+  bounds:
+  - 102
+  - 782
+  - 1396
+  - 21
+  content:
+    text: Advantage claims must survive mechanism, evidence and distribution tests — just as labour claims must survive conservation.
+    fontSize: 14
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-42
+  elementType: line
+  bounds:
+  - 72
+  - 824
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-43
+  elementType: text
+  bounds:
+  - 72
+  - 840
+  - 1456
+  - 17
+  content:
+    text: 'Published comparators: BBC News (2019 forecast) and ONS Blue Book 2020 (2019 outcome). Structural assessments remain pending evidence.'
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-44
+  elementType: text
+  bounds:
+  - 72
+  - 866
+  - 1456
+  - 16
+  content:
+    text: ACTUAL HOURS + STRUCTURAL ASSESSMENTS PENDING EMPIRICAL EVIDENCE
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top

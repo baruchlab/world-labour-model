@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+build/
+out/
+
+# Test and verification output
+coverage/
+playwright-report/
+test-results/
+*.lcov
+
+# Logs
+*.log
+logs/
+
+# Runtime data and caches
+.cache/
+.vite/
+.turbo/
+.parcel-cache/
+.rollup.cache/
+*.tsbuildinfo
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Optional Python tooling for future data adapters
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local archives and exports
+*.zip
+*.tar
+*.tar.gz
+exports/

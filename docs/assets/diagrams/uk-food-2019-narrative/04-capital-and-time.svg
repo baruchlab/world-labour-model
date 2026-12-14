@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Depreciation is not a labour history.</title>
+<desc id="desc">Speculative structural comparison. Published whole-economy comparators are identified; food-chain labour values remain pending.</desc>
+<defs><marker id="ar-rust" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#A94E32"/></marker><marker id="ar-blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355F78"/></marker><marker id="ar-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4E6D50"/></marker><marker id="ar-violet" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#67547D"/></marker><marker id="ar-ink" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#1D2925"/></marker><marker id="ar-teal" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#256F69"/></marker></defs>
+<rect width="1600" height="900" fill="#F4F0E6"/>
+<text x="72" y="41" fill="#A94E32" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.3" text-anchor="start">03  /  CAPITAL + HISTORICAL TIME</text>
+<text x="1528" y="41" fill="#647069" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="0" text-anchor="end">04 / 08</text>
+<text x="72" y="103" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" letter-spacing="0" text-anchor="start">Depreciation is not a labour history.</text>
+<text x="72" y="144" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Monetary capital consumption, actual vintage transfer and current reproduction time are three different objects</text>
+<polyline points="72,170 1528,170" fill="none" stroke="#1D2925" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="72" y="214" width="420" height="174" rx="6" fill="#DCE5E9" stroke="#355F78" stroke-width="1.3"/>
+<text x="282.0" y="249" fill="#355F78" font-family="'Courier New', monospace" font-size="17" font-weight="700" letter-spacing="0" text-anchor="middle">CONVENTIONAL £</text>
+<text x="282.0" y="292" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="middle">Consumption of fixed capital</text>
+<text x="282.0" y="335" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="middle">Asset cost allocation + revaluation</text>
+<text x="597.0" y="312" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="0" text-anchor="middle">≠</text>
+<text x="597.0" y="339" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle">no direct conversion</text>
+<rect x="702" y="214" width="826" height="174" rx="6" fill="#E8D2C5" stroke="#A94E32" stroke-width="1.3"/>
+<text x="1115.0" y="249" fill="#A94E32" font-family="'Courier New', monospace" font-size="17" font-weight="700" letter-spacing="0" text-anchor="middle">ACTUAL LABOUR LEDGER</text>
+<text x="1115.0" y="292" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="middle">Capital vintage → service use → hours transferred</text>
+<text x="1115.0" y="335" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="middle">Opening hours + new labour − transfer − consumption − scrapping = remaining</text>
+<rect x="72" y="438" width="310" height="104" rx="5" fill="#FBF9F3" stroke="#A94E32" stroke-width="1.2"/>
+<text x="227.0" y="472" fill="#A94E32" font-family="'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="0" text-anchor="middle">VINTAGE CREATED</text>
+<text x="227.0" y="511" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="middle">actual past hours</text>
+<rect x="430" y="438" width="310" height="104" rx="5" fill="#FBF9F3" stroke="#A94E32" stroke-width="1.2"/>
+<text x="585.0" y="472" fill="#A94E32" font-family="'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="0" text-anchor="middle">SERVICE IN 2019</text>
+<text x="585.0" y="511" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="middle">declared transfer rule</text>
+<rect x="788" y="438" width="310" height="104" rx="5" fill="#FBF9F3" stroke="#A94E32" stroke-width="1.2"/>
+<text x="943.0" y="472" fill="#A94E32" font-family="'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="0" text-anchor="middle">REMAINING STOCK</text>
+<text x="943.0" y="511" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="middle">actual hours conserved</text>
+<rect x="1146" y="438" width="310" height="104" rx="5" fill="#FBF9F3" stroke="#67547D" stroke-width="1.2"/>
+<text x="1301.0" y="472" fill="#67547D" font-family="'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="0" text-anchor="middle">REVALUATION £</text>
+<text x="1301.0" y="511" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="middle">claim only / no labour</text>
+<polyline points="382,490 430,490" fill="none" stroke="#A94E32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-rust)"/>
+<polyline points="740,490 788,490" fill="none" stroke="#A94E32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-rust)"/>
+<text x="1301.0" y="562" fill="#67547D" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="0" text-anchor="middle">separate monetary claim event</text>
+<rect x="72" y="586" width="704" height="102" rx="5" fill="#FBF9F3" stroke="#1D2925" stroke-width="1.2"/>
+<text x="94" y="617" fill="#1D2925" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.3" text-anchor="start">2019 ACTUAL HISTORY</text>
+<text x="94" y="659" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="0" text-anchor="start">Hours already expended are immutable.</text>
+<rect x="824" y="586" width="704" height="102" rx="5" fill="#D5E4DE" stroke="#256F69" stroke-width="1.2"/>
+<text x="846" y="617" fill="#256F69" font-family="'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.3" text-anchor="start">SEPARATE REPRODUCTION ASSESSMENT</text>
+<text x="846" y="658" fill="#256F69" font-family="'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="0" text-anchor="start">λ_reproduction = h + λA + λD  /  named technique</text>
+<rect x="72" y="724" width="1456" height="100" rx="6" fill="#1D2925"/>
+<text x="102" y="765" fill="#FBF9F3" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start">Vital insight: a machine can be cheaper to reproduce without changing its past labour.</text>
+<text x="102" y="796" fill="#FBF9F3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">Technology assessments belong in a separate ledger; monetary depreciation cannot settle actual hours transferred.</text>
+<polyline points="72,824 1528,824" fill="none" stroke="#B9B8AC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="852" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start">Speculative structure; no UK food-chain labour estimate asserted.</text>
+<text x="72" y="877" fill="#A94E32" font-family="'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="0" text-anchor="start">ACTUAL HOURS PENDING EMPIRICAL INGESTION</text>
+</svg>

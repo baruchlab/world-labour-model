@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="title desc">
+<title id="title">Reproduction circuit and claims overlay</title>
+<desc id="desc">Reproduction circuit and claims overlay. Technical schema for the World Labour-Time Reproduction and Claims Model.</desc>
+<defs><marker id="arrow-rust" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#A94E32"/></marker><marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#256F69"/></marker><marker id="arrow-violet" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67547D"/></marker><marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#4E6D50"/></marker><marker id="arrow-ink" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#1D2925"/></marker></defs>
+<rect width="1600" height="1180" fill="#F4F0E6"/>
+<text x="72" y="57" fill="#A94E32" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">WORLD LABOUR MODEL  /  SCHEMA 02</text>
+<text x="72" y="120" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="0" text-anchor="start">Reproduction circuit &amp; claims overlay</text>
+<text x="72" y="162" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start">Actual labour circulates; analytical ledgers and legal claims remain distinct</text>
+<polyline points="72,187 1528,187" fill="none" stroke="#1D2925" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1356,250 1356,213 222,213 222,250" fill="none" stroke="#A94E32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<text x="813.0" y="203" fill="#A94E32" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="0" text-anchor="middle">consumption &amp; social reproduction renew labour capacity</text>
+<polyline points="372,335 450,335" fill="none" stroke="#A94E32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<polyline points="750,335 828,335" fill="none" stroke="#A94E32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<polyline points="1128,335 1206,335" fill="none" stroke="#A94E32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<polyline points="1200,420 1200,452 650,452 650,420" fill="none" stroke="#256F69" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="1175.0" y="438" fill="#256F69" font-family="'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="0" text-anchor="middle">stored labour transferred</text>
+<rect x="72" y="250" width="300" height="170" rx="8" fill="#E8D2C5" stroke="#A94E32" stroke-width="1.8"/>
+<text x="92" y="290" fill="#A94E32" font-family="'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="0" text-anchor="start">LIVING LABOUR</text>
+<text x="92" y="329" fill="#647069" font-family="'Courier New', monospace" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">actual / living</text>
+<text x="92" y="368" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Current hours expended</text>
+<text x="92" y="396" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">direct + allocated</text>
+<rect x="450" y="250" width="300" height="170" rx="8" fill="#FBF9F3" stroke="#A94E32" stroke-width="1.8"/>
+<text x="470" y="290" fill="#A94E32" font-family="'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="0" text-anchor="start">PRODUCTION</text>
+<text x="470" y="329" fill="#647069" font-family="'Courier New', monospace" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">activity + technique</text>
+<text x="470" y="368" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Labour mixed with means</text>
+<text x="470" y="396" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">of production &amp; nature</text>
+<rect x="828" y="250" width="300" height="170" rx="8" fill="#D5E4DE" stroke="#256F69" stroke-width="1.8"/>
+<text x="848" y="290" fill="#256F69" font-family="'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="0" text-anchor="start">OUTPUTS &amp; VINTAGES</text>
+<text x="848" y="329" fill="#647069" font-family="'Courier New', monospace" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">actual / stored_remaining</text>
+<text x="848" y="368" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Products and capital carry</text>
+<text x="848" y="396" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">traceable labour genealogy</text>
+<rect x="1206" y="250" width="300" height="170" rx="8" fill="#FBF9F3" stroke="#A94E32" stroke-width="1.8"/>
+<text x="1226" y="290" fill="#A94E32" font-family="'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="0" text-anchor="start">REPRODUCTION</text>
+<text x="1226" y="329" fill="#647069" font-family="'Courier New', monospace" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">consumption / care</text>
+<text x="1226" y="368" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Labour capacity and social</text>
+<text x="1226" y="396" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">life are reproduced</text>
+<polyline points="432,490 600,420" fill="none" stroke="#4E6D50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow-green)"/>
+<polyline points="700,490 700,420" fill="none" stroke="#A94E32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<polyline points="1356,420 1356,490" fill="none" stroke="#256F69" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="72" y="490" width="360" height="180" rx="8" fill="#DCE4D5" stroke="#4E6D50" stroke-width="1.6"/>
+<text x="94" y="525" fill="#4E6D50" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">NATURAL CONDITIONS</text>
+<text x="94" y="565" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Labour mixed with land, ecosystems</text>
+<text x="94" y="595" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">and materials where pertinent.</text>
+<text x="94" y="630" fill="#4E6D50" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="0" text-anchor="start">depletion · restoration · maintenance</text>
+<rect x="500" y="490" width="600" height="180" rx="8" fill="#FBF9F3" stroke="#A94E32" stroke-width="1.6"/>
+<text x="522" y="525" fill="#A94E32" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">ACTIVITY ROLES  /  CLASSIFY, DO NOT PREJUDGE</text>
+<text x="522" y="565" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">direct production · enabling · maintenance</text>
+<text x="522" y="595" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">care &amp; reproduction · administration · circulation</text>
+<text x="522" y="629" fill="#A94E32" font-family="'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">productive / unproductive / reproductive_extended / undetermined</text>
+<rect x="1180" y="490" width="348" height="180" rx="8" fill="#D5E4DE" stroke="#256F69" stroke-width="1.6"/>
+<text x="1202" y="525" fill="#256F69" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">STORED-LABOUR FATES</text>
+<text x="1202" y="565" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">transferred  →  new genealogy</text>
+<text x="1202" y="597" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">consumed   →  final use</text>
+<text x="1202" y="629" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">scrapped    →  loss</text>
+<rect x="72" y="720" width="700" height="244" rx="8" fill="#D5E4DE" stroke="#256F69" stroke-width="1.6"/>
+<text x="96" y="755" fill="#256F69" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">SEPARATE ANALYTICAL LEDGERS</text>
+<text x="96" y="795" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="700" letter-spacing="0" text-anchor="start">ACTUAL  /  immutable historical hours and genealogies</text>
+<text x="96" y="833" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">REPRODUCTION  /  current technique; recalculable</text>
+<text x="96" y="867" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">REQUIRED + AVOIDED  /  future needs and labour saved</text>
+<text x="96" y="901" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">CLAIMED  /  prospective labour commanded by claims</text>
+<text x="96" y="942" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">Assessments cite sources and assumptions; none rewrites actual history.</text>
+<rect x="820" y="720" width="708" height="244" rx="8" fill="#E2DCE8" stroke="#67547D" stroke-width="1.6"/>
+<text x="844" y="755" fill="#67547D" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">LEGAL &amp; FINANCIAL CLAIMS OVERLAY</text>
+<text x="844" y="797" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">created · transferred · serviced · revalued</text>
+<text x="844" y="831" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">defaulted · extinguished</text>
+<text x="844" y="873" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Claims can command future labour or surplus and alter distribution.</text>
+<text x="844" y="907" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">Administration may expend labour; revaluation itself produces none.</text>
+<text x="844" y="942" fill="#67547D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="0" text-anchor="start">Money, debt and asset prices are not embodied-labour quantities.</text>
+<polyline points="820,896 772,896" fill="none" stroke="#67547D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow-violet)"/>
+<rect x="72" y="1000" width="1456" height="116" rx="8" fill="#ECE0BE" stroke="#A87927" stroke-width="1.6"/>
+<text x="96" y="1033" fill="#A87927" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">FUTURE SRT REVISION  /  VERSIONED VALUE CONFIGURATION</text>
+<text x="96" y="1072" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="0" text-anchor="start">Care and social reproduction + project-defined proto-value assessment</text>
+<text x="96" y="1100" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">Unit and accounting behaviour remain undefined: no automatic addition to labour hours or commodity value; actual event history stays unchanged.</text>
+<polyline points="72,1150 118,1150" fill="none" stroke="#A94E32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<text x="132" y="1150" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">labour / output flow</text>
+<polyline points="400,1150 446,1150" fill="none" stroke="#256F69" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="460" y="1150" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">stored labour transfer</text>
+<polyline points="742,1150 788,1150" fill="none" stroke="#4E6D50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<text x="802" y="1150" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">natural-condition relation</text>
+<polyline points="1110,1150 1156,1150" fill="none" stroke="#67547D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<text x="1170" y="1150" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">claim / analytical relation</text>
+</svg>

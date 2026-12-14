@@ -1,0 +1,781 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 28
+  - 1200
+  - 17.55
+  content:
+    text: 03  /  CAPITAL + HISTORICAL TIME
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 1400
+  - 28
+  - 128
+  - 17.55
+  content:
+    text: 04 / 08
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 66
+  - 1456
+  - 52
+  content:
+    text: Depreciation is not a labour history.
+    fontSize: 37
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-4
+  elementType: text
+  bounds:
+  - 72
+  - 127
+  - 1456
+  - 25
+  content:
+    text: Monetary capital consumption, actual vintage transfer and current reproduction time are three different objects
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-5
+  elementType: line
+  bounds:
+  - 72
+  - 170
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: shape-6
+  elementType: shape
+  bounds:
+  - 72
+  - 214
+  - 420
+  - 174
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE5E9'
+  border:
+    style: solid
+    width: 1.3
+    color: '#355F78'
+- elementId: text-7
+  elementType: text
+  bounds:
+  - 88
+  - 232
+  - 388
+  - 22.950000000000003
+  content:
+    text: CONVENTIONAL £
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-8
+  elementType: text
+  bounds:
+  - 88
+  - 272
+  - 388
+  - 27.0
+  content:
+    text: Consumption of fixed capital
+    fontSize: 20
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-9
+  elementType: text
+  bounds:
+  - 100
+  - 320
+  - 364
+  - 20.25
+  content:
+    text: Asset cost allocation + revaluation
+    fontSize: 15
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 522
+  - 260
+  - 150
+  - 70.2
+  content:
+    text: ≠
+    fontSize: 52
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-11
+  elementType: text
+  bounds:
+  - 510
+  - 326
+  - 174
+  - 17.55
+  content:
+    text: no direct conversion
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-12
+  elementType: shape
+  bounds:
+  - 702
+  - 214
+  - 826
+  - 174
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.3
+    color: '#A94E32'
+- elementId: text-13
+  elementType: text
+  bounds:
+  - 718
+  - 232
+  - 794
+  - 22.950000000000003
+  content:
+    text: ACTUAL LABOUR LEDGER
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-14
+  elementType: text
+  bounds:
+  - 718
+  - 272
+  - 794
+  - 27.0
+  content:
+    text: Capital vintage → service use → hours transferred
+    fontSize: 20
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-15
+  elementType: text
+  bounds:
+  - 734
+  - 320
+  - 762
+  - 20.25
+  content:
+    text: Opening hours + new labour − transfer − consumption − scrapping = remaining
+    fontSize: 15
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-16
+  elementType: shape
+  bounds:
+  - 72
+  - 438
+  - 310
+  - 104
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#A94E32'
+- elementId: text-17
+  elementType: text
+  bounds:
+  - 84
+  - 458
+  - 286
+  - 18.900000000000002
+  content:
+    text: VINTAGE CREATED
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 84
+  - 497
+  - 286
+  - 18.900000000000002
+  content:
+    text: actual past hours
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-19
+  elementType: shape
+  bounds:
+  - 430
+  - 438
+  - 310
+  - 104
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#A94E32'
+- elementId: text-20
+  elementType: text
+  bounds:
+  - 442
+  - 458
+  - 286
+  - 18.900000000000002
+  content:
+    text: SERVICE IN 2019
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-21
+  elementType: text
+  bounds:
+  - 442
+  - 497
+  - 286
+  - 18.900000000000002
+  content:
+    text: declared transfer rule
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-22
+  elementType: shape
+  bounds:
+  - 788
+  - 438
+  - 310
+  - 104
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#A94E32'
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 800
+  - 458
+  - 286
+  - 18.900000000000002
+  content:
+    text: REMAINING STOCK
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-24
+  elementType: text
+  bounds:
+  - 800
+  - 497
+  - 286
+  - 18.900000000000002
+  content:
+    text: actual hours conserved
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-25
+  elementType: shape
+  bounds:
+  - 1146
+  - 438
+  - 310
+  - 104
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#67547D'
+- elementId: text-26
+  elementType: text
+  bounds:
+  - 1158
+  - 458
+  - 286
+  - 18.900000000000002
+  content:
+    text: REVALUATION £
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#67547D'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-27
+  elementType: text
+  bounds:
+  - 1158
+  - 497
+  - 286
+  - 18.900000000000002
+  content:
+    text: claim only / no labour
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-28
+  elementType: line
+  bounds:
+  - 382
+  - 490
+  - 48
+  - 1
+  viewBox:
+  - 48
+  - 1
+  points: 0,0 48,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.8
+    color: '#A94E32'
+- elementId: line-29
+  elementType: line
+  bounds:
+  - 740
+  - 490
+  - 48
+  - 1
+  viewBox:
+  - 48
+  - 1
+  points: 0,0 48,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.8
+    color: '#A94E32'
+- elementId: text-30
+  elementType: text
+  bounds:
+  - 1146
+  - 550
+  - 310
+  - 16.200000000000003
+  content:
+    text: separate monetary claim event
+    fontSize: 12
+    fontFamily: Arial
+    color: '#67547D'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-31
+  elementType: shape
+  bounds:
+  - 72
+  - 586
+  - 704
+  - 102
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: text-32
+  elementType: text
+  bounds:
+  - 94
+  - 604
+  - 620
+  - 17.55
+  content:
+    text: 2019 ACTUAL HISTORY
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-33
+  elementType: text
+  bounds:
+  - 94
+  - 640
+  - 620
+  - 25.650000000000002
+  content:
+    text: Hours already expended are immutable.
+    fontSize: 19
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-34
+  elementType: shape
+  bounds:
+  - 824
+  - 586
+  - 704
+  - 102
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#D5E4DE'
+  border:
+    style: solid
+    width: 1.2
+    color: '#256F69'
+- elementId: text-35
+  elementType: text
+  bounds:
+  - 846
+  - 604
+  - 620
+  - 17.55
+  content:
+    text: SEPARATE REPRODUCTION ASSESSMENT
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#256F69'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-36
+  elementType: text
+  bounds:
+  - 846
+  - 640
+  - 620
+  - 24.3
+  content:
+    text: λ_reproduction = h + λA + λD  /  named technique
+    fontSize: 18
+    fontFamily: Courier New
+    color: '#256F69'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-37
+  elementType: shape
+  bounds:
+  - 72
+  - 724
+  - 1456
+  - 100
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#1D2925'
+- elementId: text-38
+  elementType: text
+  bounds:
+  - 102
+  - 744
+  - 1396
+  - 30
+  content:
+    text: 'Vital insight: a machine can be cheaper to reproduce without changing its past labour.'
+    fontSize: 21
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-39
+  elementType: text
+  bounds:
+  - 102
+  - 782
+  - 1396
+  - 21
+  content:
+    text: Technology assessments belong in a separate ledger; monetary depreciation cannot settle actual hours transferred.
+    fontSize: 14
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-40
+  elementType: line
+  bounds:
+  - 72
+  - 824
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-41
+  elementType: text
+  bounds:
+  - 72
+  - 840
+  - 1456
+  - 17
+  content:
+    text: Speculative structure; no UK food-chain labour estimate asserted.
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-42
+  elementType: text
+  bounds:
+  - 72
+  - 866
+  - 1456
+  - 16
+  content:
+    text: ACTUAL HOURS PENDING EMPIRICAL INGESTION
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top

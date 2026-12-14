@@ -1,0 +1,20 @@
+version: v2
+title: UK Food 2019 — Conventional Account and Labour-Time Counter-Model
+size:
+- 1600
+- 900
+theme:
+  colors:
+    primary: '#A94E32'
+    secondary: '#355F78'
+    text: '#1D2925'
+    background: '#F4F0E6'
+pages:
+- pages/1-headline-and-question.page
+- pages/2-scope-before-theory.page
+- pages/3-labour-genealogy.page
+- pages/4-capital-and-time.page
+- pages/5-social-reproduction.page
+- pages/6-natural-conditions.page
+- pages/7-financial-claims.page
+- pages/8-explanatory-surplus.page

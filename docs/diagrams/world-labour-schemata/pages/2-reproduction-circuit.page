@@ -1,0 +1,1430 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 42
+  - 500
+  - 24
+  content:
+    text: WORLD LABOUR MODEL  /  SCHEMA 02
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.5
+    lineHeight: 1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 72
+  - 78
+  - 1456
+  - 58
+  content:
+    text: Reproduction circuit & claims overlay
+    fontSize: 42
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 142
+  - 1456
+  - 30
+  content:
+    text: Actual labour circulates; analytical ledgers and legal claims remain distinct
+    fontSize: 20
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-4
+  elementType: line
+  bounds:
+  - 72
+  - 187
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.5
+    color: '#1D2925'
+- elementId: line-5
+  elementType: line
+  bounds:
+  - 222
+  - 213
+  - 1134
+  - 37
+  viewBox:
+  - 1134
+  - 37
+  points: 1134,37 1134,0 0,0 0,37
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.4
+    color: '#A94E32'
+- elementId: text-6
+  elementType: text
+  bounds:
+  - 518
+  - 188
+  - 590
+  - 22
+  content:
+    text: consumption & social reproduction renew labour capacity
+    fontSize: 15
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-7
+  elementType: line
+  bounds:
+  - 372
+  - 335
+  - 78
+  - 1
+  viewBox:
+  - 78
+  - 1
+  points: 0,0 78,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 3
+    color: '#A94E32'
+- elementId: line-8
+  elementType: line
+  bounds:
+  - 750
+  - 335
+  - 78
+  - 1
+  viewBox:
+  - 78
+  - 1
+  points: 0,0 78,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 3
+    color: '#A94E32'
+- elementId: line-9
+  elementType: line
+  bounds:
+  - 1128
+  - 335
+  - 78
+  - 1
+  viewBox:
+  - 78
+  - 1
+  points: 0,0 78,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 3
+    color: '#A94E32'
+- elementId: line-10
+  elementType: line
+  bounds:
+  - 650
+  - 420
+  - 550
+  - 32
+  viewBox:
+  - 550
+  - 32
+  points: 550,0 550,32 0,32 0,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.5
+    color: '#256F69'
+- elementId: text-11
+  elementType: text
+  bounds:
+  - 790
+  - 424
+  - 270
+  - 20
+  content:
+    text: stored labour transferred
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#256F69'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-12
+  elementType: shape
+  bounds:
+  - 72
+  - 250
+  - 300
+  - 170
+  shapeName: roundRect
+  adjustments:
+  - 4705
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.8
+    color: '#A94E32'
+- elementId: text-13
+  elementType: text
+  bounds:
+  - 92
+  - 272
+  - 260
+  - 28
+  content:
+    text: LIVING LABOUR
+    fontSize: 18
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-14
+  elementType: text
+  bounds:
+  - 92
+  - 313
+  - 260
+  - 25
+  content:
+    text: actual / living
+    fontSize: 16
+    fontFamily: Courier New
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-15
+  elementType: text
+  bounds:
+  - 92
+  - 352
+  - 260
+  - 24
+  content:
+    text: Current hours expended
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-16
+  elementType: text
+  bounds:
+  - 92
+  - 380
+  - 260
+  - 24
+  content:
+    text: direct + allocated
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-17
+  elementType: shape
+  bounds:
+  - 450
+  - 250
+  - 300
+  - 170
+  shapeName: roundRect
+  adjustments:
+  - 4705
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.8
+    color: '#A94E32'
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 470
+  - 272
+  - 260
+  - 28
+  content:
+    text: PRODUCTION
+    fontSize: 18
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-19
+  elementType: text
+  bounds:
+  - 470
+  - 313
+  - 260
+  - 25
+  content:
+    text: activity + technique
+    fontSize: 16
+    fontFamily: Courier New
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-20
+  elementType: text
+  bounds:
+  - 470
+  - 352
+  - 260
+  - 24
+  content:
+    text: Labour mixed with means
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-21
+  elementType: text
+  bounds:
+  - 470
+  - 380
+  - 260
+  - 24
+  content:
+    text: of production & nature
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-22
+  elementType: shape
+  bounds:
+  - 828
+  - 250
+  - 300
+  - 170
+  shapeName: roundRect
+  adjustments:
+  - 4705
+  fill:
+    type: solid
+    color: '#D5E4DE'
+  border:
+    style: solid
+    width: 1.8
+    color: '#256F69'
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 848
+  - 272
+  - 260
+  - 28
+  content:
+    text: OUTPUTS & VINTAGES
+    fontSize: 18
+    fontFamily: Courier New
+    color: '#256F69'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-24
+  elementType: text
+  bounds:
+  - 848
+  - 313
+  - 260
+  - 25
+  content:
+    text: actual / stored_remaining
+    fontSize: 16
+    fontFamily: Courier New
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-25
+  elementType: text
+  bounds:
+  - 848
+  - 352
+  - 260
+  - 24
+  content:
+    text: Products and capital carry
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-26
+  elementType: text
+  bounds:
+  - 848
+  - 380
+  - 260
+  - 24
+  content:
+    text: traceable labour genealogy
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-27
+  elementType: shape
+  bounds:
+  - 1206
+  - 250
+  - 300
+  - 170
+  shapeName: roundRect
+  adjustments:
+  - 4705
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.8
+    color: '#A94E32'
+- elementId: text-28
+  elementType: text
+  bounds:
+  - 1226
+  - 272
+  - 260
+  - 28
+  content:
+    text: REPRODUCTION
+    fontSize: 18
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-29
+  elementType: text
+  bounds:
+  - 1226
+  - 313
+  - 260
+  - 25
+  content:
+    text: consumption / care
+    fontSize: 16
+    fontFamily: Courier New
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-30
+  elementType: text
+  bounds:
+  - 1226
+  - 352
+  - 260
+  - 24
+  content:
+    text: Labour capacity and social
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-31
+  elementType: text
+  bounds:
+  - 1226
+  - 380
+  - 260
+  - 24
+  content:
+    text: life are reproduced
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-32
+  elementType: line
+  bounds:
+  - 432
+  - 420
+  - 168
+  - 70
+  viewBox:
+  - 168
+  - 70
+  points: 0,70 168,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: dash
+    width: 2.5
+    color: '#4E6D50'
+- elementId: line-33
+  elementType: line
+  bounds:
+  - 700
+  - 420
+  - 1
+  - 70
+  viewBox:
+  - 1
+  - 70
+  points: 0,70 0,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: '#A94E32'
+- elementId: line-34
+  elementType: line
+  bounds:
+  - 1356
+  - 420
+  - 1
+  - 70
+  viewBox:
+  - 1
+  - 70
+  points: 0,0 0,70
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.5
+    color: '#256F69'
+- elementId: shape-35
+  elementType: shape
+  bounds:
+  - 72
+  - 490
+  - 360
+  - 180
+  shapeName: roundRect
+  adjustments:
+  - 4444
+  fill:
+    type: solid
+    color: '#DCE4D5'
+  border:
+    style: solid
+    width: 1.6
+    color: '#4E6D50'
+- elementId: text-36
+  elementType: text
+  bounds:
+  - 94
+  - 510
+  - 500
+  - 24
+  content:
+    text: NATURAL CONDITIONS
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#4E6D50'
+    bold: true
+    letterSpacing: 1.5
+    lineHeight: 1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-37
+  elementType: text
+  bounds:
+  - 94
+  - 548
+  - 315
+  - 25
+  content:
+    text: Labour mixed with land, ecosystems
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-38
+  elementType: text
+  bounds:
+  - 94
+  - 578
+  - 315
+  - 25
+  content:
+    text: and materials where pertinent.
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-39
+  elementType: text
+  bounds:
+  - 94
+  - 615
+  - 315
+  - 24
+  content:
+    text: depletion · restoration · maintenance
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#4E6D50'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-40
+  elementType: shape
+  bounds:
+  - 500
+  - 490
+  - 600
+  - 180
+  shapeName: roundRect
+  adjustments:
+  - 4444
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.6
+    color: '#A94E32'
+- elementId: text-41
+  elementType: text
+  bounds:
+  - 522
+  - 510
+  - 500
+  - 24
+  content:
+    text: ACTIVITY ROLES  /  CLASSIFY, DO NOT PREJUDGE
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.5
+    lineHeight: 1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-42
+  elementType: text
+  bounds:
+  - 522
+  - 548
+  - 555
+  - 25
+  content:
+    text: direct production · enabling · maintenance
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-43
+  elementType: text
+  bounds:
+  - 522
+  - 578
+  - 555
+  - 25
+  content:
+    text: care & reproduction · administration · circulation
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-44
+  elementType: text
+  bounds:
+  - 522
+  - 615
+  - 555
+  - 24
+  content:
+    text: productive / unproductive / reproductive_extended / undetermined
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-45
+  elementType: shape
+  bounds:
+  - 1180
+  - 490
+  - 348
+  - 180
+  shapeName: roundRect
+  adjustments:
+  - 4444
+  fill:
+    type: solid
+    color: '#D5E4DE'
+  border:
+    style: solid
+    width: 1.6
+    color: '#256F69'
+- elementId: text-46
+  elementType: text
+  bounds:
+  - 1202
+  - 510
+  - 300
+  - 24
+  content:
+    text: STORED-LABOUR FATES
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#256F69'
+    bold: true
+    letterSpacing: 1.5
+    lineHeight: 1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-47
+  elementType: text
+  bounds:
+  - 1202
+  - 548
+  - 300
+  - 25
+  content:
+    text: transferred  →  new genealogy
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-48
+  elementType: text
+  bounds:
+  - 1202
+  - 580
+  - 300
+  - 25
+  content:
+    text: consumed   →  final use
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-49
+  elementType: text
+  bounds:
+  - 1202
+  - 612
+  - 300
+  - 25
+  content:
+    text: scrapped    →  loss
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-50
+  elementType: shape
+  bounds:
+  - 72
+  - 720
+  - 700
+  - 244
+  shapeName: roundRect
+  adjustments:
+  - 3278
+  fill:
+    type: solid
+    color: '#D5E4DE'
+  border:
+    style: solid
+    width: 1.6
+    color: '#256F69'
+- elementId: text-51
+  elementType: text
+  bounds:
+  - 96
+  - 740
+  - 500
+  - 24
+  content:
+    text: SEPARATE ANALYTICAL LEDGERS
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#256F69'
+    bold: true
+    letterSpacing: 1.5
+    lineHeight: 1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-52
+  elementType: text
+  bounds:
+  - 96
+  - 778
+  - 650
+  - 26
+  content:
+    text: ACTUAL  /  immutable historical hours and genealogies
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-53
+  elementType: text
+  bounds:
+  - 96
+  - 816
+  - 650
+  - 26
+  content:
+    text: REPRODUCTION  /  current technique; recalculable
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-54
+  elementType: text
+  bounds:
+  - 96
+  - 850
+  - 650
+  - 26
+  content:
+    text: REQUIRED + AVOIDED  /  future needs and labour saved
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-55
+  elementType: text
+  bounds:
+  - 96
+  - 884
+  - 650
+  - 26
+  content:
+    text: CLAIMED  /  prospective labour commanded by claims
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-56
+  elementType: text
+  bounds:
+  - 96
+  - 927
+  - 650
+  - 22
+  content:
+    text: Assessments cite sources and assumptions; none rewrites actual history.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-57
+  elementType: shape
+  bounds:
+  - 820
+  - 720
+  - 708
+  - 244
+  shapeName: roundRect
+  adjustments:
+  - 3278
+  fill:
+    type: solid
+    color: '#E2DCE8'
+  border:
+    style: solid
+    width: 1.6
+    color: '#67547D'
+- elementId: text-58
+  elementType: text
+  bounds:
+  - 844
+  - 740
+  - 500
+  - 24
+  content:
+    text: LEGAL & FINANCIAL CLAIMS OVERLAY
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#67547D'
+    bold: true
+    letterSpacing: 1.5
+    lineHeight: 1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-59
+  elementType: text
+  bounds:
+  - 844
+  - 780
+  - 660
+  - 26
+  content:
+    text: created · transferred · serviced · revalued
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-60
+  elementType: text
+  bounds:
+  - 844
+  - 814
+  - 660
+  - 26
+  content:
+    text: defaulted · extinguished
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-61
+  elementType: text
+  bounds:
+  - 844
+  - 856
+  - 660
+  - 25
+  content:
+    text: Claims can command future labour or surplus and alter distribution.
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-62
+  elementType: text
+  bounds:
+  - 844
+  - 890
+  - 660
+  - 25
+  content:
+    text: Administration may expend labour; revaluation itself produces none.
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-63
+  elementType: text
+  bounds:
+  - 844
+  - 927
+  - 660
+  - 22
+  content:
+    text: Money, debt and asset prices are not embodied-labour quantities.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#67547D'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-64
+  elementType: shape
+  bounds:
+  - 72
+  - 1000
+  - 1456
+  - 116
+  shapeName: roundRect
+  adjustments:
+  - 6896
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  border:
+    style: solid
+    width: 1.6
+    color: '#A87927'
+- elementId: text-65
+  elementType: text
+  bounds:
+  - 96
+  - 1018
+  - 500
+  - 24
+  content:
+    text: FUTURE SRT REVISION  /  VERSIONED VALUE CONFIGURATION
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A87927'
+    bold: true
+    letterSpacing: 1.5
+    lineHeight: 1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-66
+  elementType: text
+  bounds:
+  - 96
+  - 1054
+  - 1370
+  - 25
+  content:
+    text: Care and social reproduction + project-defined proto-value assessment
+    fontSize: 18
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-67
+  elementType: text
+  bounds:
+  - 96
+  - 1085
+  - 1370
+  - 22
+  content:
+    text: 'Unit and accounting behaviour remain undefined: no automatic addition to labour hours or commodity value; actual event history stays
+      unchanged.'
+    fontSize: 15
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-68
+  elementType: line
+  bounds:
+  - 72
+  - 1150
+  - 46
+  - 1
+  viewBox:
+  - 46
+  - 1
+  points: 0,0 46,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.5
+    color: '#A94E32'
+- elementId: text-69
+  elementType: text
+  bounds:
+  - 132
+  - 1136
+  - 250
+  - 22
+  content:
+    text: labour / output flow
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-70
+  elementType: line
+  bounds:
+  - 400
+  - 1150
+  - 46
+  - 1
+  viewBox:
+  - 46
+  - 1
+  points: 0,0 46,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.5
+    color: '#256F69'
+- elementId: text-71
+  elementType: text
+  bounds:
+  - 460
+  - 1136
+  - 260
+  - 22
+  content:
+    text: stored labour transfer
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-72
+  elementType: line
+  bounds:
+  - 742
+  - 1150
+  - 46
+  - 1
+  viewBox:
+  - 46
+  - 1
+  points: 0,0 46,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: dash
+    width: 2.5
+    color: '#4E6D50'
+- elementId: text-73
+  elementType: text
+  bounds:
+  - 802
+  - 1136
+  - 290
+  - 22
+  content:
+    text: natural-condition relation
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-74
+  elementType: line
+  bounds:
+  - 1110
+  - 1150
+  - 46
+  - 1
+  viewBox:
+  - 46
+  - 1
+  points: 0,0 46,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: dash
+    width: 2.5
+    color: '#67547D'
+- elementId: text-75
+  elementType: text
+  bounds:
+  - 1170
+  - 1136
+  - 340
+  - 22
+  content:
+    text: claim / analytical relation
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.2
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-claims-to-assessment
+  elementType: line
+  bounds:
+  - 772
+  - 896
+  - 48
+  - 1
+  viewBox:
+  - 48
+  - 1
+  points: 48,0 0,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: dash
+    width: 2
+    color: '#67547D'

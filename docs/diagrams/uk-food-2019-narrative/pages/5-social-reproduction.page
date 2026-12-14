@@ -1,0 +1,783 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 28
+  - 1200
+  - 17.55
+  content:
+    text: 04  /  TRANSNATIONAL SOCIAL REPRODUCTION
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 1400
+  - 28
+  - 128
+  - 17.55
+  content:
+    text: 05 / 08
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 66
+  - 1456
+  - 52
+  content:
+    text: The transnational workforce behind the workforce.
+    fontSize: 37
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-4
+  elementType: text
+  bounds:
+  - 72
+  - 127
+  - 1456
+  - 25
+  content:
+    text: Offshore production and the reproduction of labour capacity can be separated across households, borders and accounts
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-5
+  elementType: line
+  bounds:
+  - 72
+  - 170
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: shape-6
+  elementType: shape
+  bounds:
+  - 72
+  - 216
+  - 380
+  - 110
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.3
+    color: '#A94E32'
+- elementId: text-7
+  elementType: text
+  bounds:
+  - 86
+  - 240
+  - 352
+  - 21.6
+  content:
+    text: OFFSHORE LABOUR
+    fontSize: 16
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-8
+  elementType: text
+  bounds:
+  - 86
+  - 280
+  - 352
+  - 17.55
+  content:
+    text: agriculture + inputs + logistics
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-9
+  elementType: shape
+  bounds:
+  - 610
+  - 216
+  - 380
+  - 110
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.3
+    color: '#A94E32'
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 624
+  - 240
+  - 352
+  - 21.6
+  content:
+    text: GLOBAL FOOD CHAIN
+    fontSize: 16
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-11
+  elementType: text
+  bounds:
+  - 624
+  - 280
+  - 352
+  - 17.55
+  content:
+    text: wages + buyer relations + migration
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-12
+  elementType: shape
+  bounds:
+  - 1148
+  - 216
+  - 380
+  - 110
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.3
+    color: '#A94E32'
+- elementId: text-13
+  elementType: text
+  bounds:
+  - 1162
+  - 240
+  - 352
+  - 21.6
+  content:
+    text: UK FOOD BUNDLE
+    fontSize: 16
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-14
+  elementType: text
+  bounds:
+  - 1162
+  - 280
+  - 352
+  - 17.55
+  content:
+    text: household final consumption
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-15
+  elementType: line
+  bounds:
+  - 452
+  - 271
+  - 158
+  - 1
+  viewBox:
+  - 158
+  - 1
+  points: 0,0 158,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: '#A94E32'
+- elementId: line-16
+  elementType: line
+  bounds:
+  - 990
+  - 271
+  - 158
+  - 1
+  viewBox:
+  - 158
+  - 1
+  points: 0,0 158,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: '#A94E32'
+- elementId: shape-17
+  elementType: shape
+  bounds:
+  - 72
+  - 414
+  - 380
+  - 126
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#4E6D50'
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 86
+  - 436
+  - 352
+  - 18.900000000000002
+  content:
+    text: OFFSHORE REPRODUCTION
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#4E6D50'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-19
+  elementType: text
+  bounds:
+  - 86
+  - 478
+  - 352
+  - 18.900000000000002
+  content:
+    text: unpaid care + subsistence
+    fontSize: 14
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-20
+  elementType: text
+  bounds:
+  - 86
+  - 508
+  - 352
+  - 17.55
+  content:
+    text: community + generational reproduction
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-21
+  elementType: line
+  bounds:
+  - 262
+  - 326
+  - 1
+  - 88
+  viewBox:
+  - 1
+  - 88
+  points: 0,88 0,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.7
+    color: '#4E6D50'
+- elementId: shape-22
+  elementType: shape
+  bounds:
+  - 610
+  - 414
+  - 380
+  - 126
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#4E6D50'
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 624
+  - 436
+  - 352
+  - 18.900000000000002
+  content:
+    text: TRANSNATIONAL HOUSEHOLDS
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#4E6D50'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-24
+  elementType: text
+  bounds:
+  - 624
+  - 478
+  - 352
+  - 18.900000000000002
+  content:
+    text: migration-separated care
+    fontSize: 14
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-25
+  elementType: text
+  bounds:
+  - 624
+  - 508
+  - 352
+  - 17.55
+  content:
+    text: remittance-supported reproduction
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-26
+  elementType: line
+  bounds:
+  - 800
+  - 326
+  - 1
+  - 88
+  viewBox:
+  - 1
+  - 88
+  points: 0,88 0,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.7
+    color: '#4E6D50'
+- elementId: shape-27
+  elementType: shape
+  bounds:
+  - 1148
+  - 414
+  - 380
+  - 126
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#4E6D50'
+- elementId: text-28
+  elementType: text
+  bounds:
+  - 1162
+  - 436
+  - 352
+  - 18.900000000000002
+  content:
+    text: UK REPRODUCTION
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#4E6D50'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-29
+  elementType: text
+  bounds:
+  - 1162
+  - 478
+  - 352
+  - 18.900000000000002
+  content:
+    text: paid + unpaid care
+    fontSize: 14
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-30
+  elementType: text
+  bounds:
+  - 1162
+  - 508
+  - 352
+  - 17.55
+  content:
+    text: daily reproduction of labour capacity
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-31
+  elementType: line
+  bounds:
+  - 1338
+  - 326
+  - 1
+  - 88
+  viewBox:
+  - 1
+  - 88
+  points: 0,88 0,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.7
+    color: '#4E6D50'
+- elementId: line-32
+  elementType: line
+  bounds:
+  - 260
+  - 540
+  - 540
+  - 1
+  viewBox:
+  - 540
+  - 1
+  points: 540,0 0,0 0,0 0,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: dash
+    width: 1.5
+    color: '#67547D'
+- elementId: line-33
+  elementType: line
+  bounds:
+  - 262
+  - 414
+  - 538
+  - 156
+  viewBox:
+  - 538
+  - 156
+  points: 538,0 538,156 0,156 0,126
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: dash
+    width: 1.6
+    color: '#67547D'
+- elementId: text-34
+  elementType: text
+  bounds:
+  - 404
+  - 548
+  - 390
+  - 16.200000000000003
+  content:
+    text: remittances / monetary flow ≠ labour flow
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#67547D'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-35
+  elementType: shape
+  bounds:
+  - 72
+  - 626
+  - 1456
+  - 58
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E2DCE8'
+  border:
+    style: solid
+    width: 1.1
+    color: '#67547D'
+- elementId: text-36
+  elementType: text
+  bounds:
+  - 94
+  - 644
+  - 1412
+  - 18.900000000000002
+  content:
+    text: 'ACTUAL HOURS: paid + unpaid, UK + offshore  /  VALUE STATUS: separately configured  /  SRT PROTO-VALUE: future separate assessment'
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#67547D'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-37
+  elementType: shape
+  bounds:
+  - 72
+  - 724
+  - 1456
+  - 100
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#1D2925'
+- elementId: text-38
+  elementType: text
+  bounds:
+  - 102
+  - 744
+  - 1396
+  - 30
+  content:
+    text: 'Vital insight: UK consumption can rest on reproductive costs borne by households elsewhere.'
+    fontSize: 21
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-39
+  elementType: text
+  bounds:
+  - 102
+  - 782
+  - 1396
+  - 21
+  content:
+    text: Prices do not enumerate those costs; subordination requires evidence beyond location or low wages.
+    fontSize: 14
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-40
+  elementType: line
+  bounds:
+  - 72
+  - 824
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-41
+  elementType: text
+  bounds:
+  - 72
+  - 840
+  - 1456
+  - 17
+  content:
+    text: 'Boundary reference: ONS Household Satellite Account, UK: 2023. No offshore reproductive total asserted here.'
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-42
+  elementType: text
+  bounds:
+  - 72
+  - 866
+  - 1456
+  - 16
+  content:
+    text: ACTUAL HOURS + STRUCTURAL ASSESSMENTS PENDING EMPIRICAL EVIDENCE
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top

@@ -1,0 +1,741 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 28
+  - 1200
+  - 17.55
+  content:
+    text: 02  /  GLOBAL LABOUR GENEALOGY
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 1400
+  - 28
+  - 128
+  - 17.55
+  content:
+    text: 03 / 08
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 66
+  - 1456
+  - 52
+  content:
+    text: One basket contains more than direct UK hours.
+    fontSize: 37
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-4
+  elementType: text
+  bounds:
+  - 72
+  - 127
+  - 1456
+  - 25
+  content:
+    text: The ledger traces UK and offshore labour while reproductive hours and unresolved genealogies retain their own identities
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-5
+  elementType: line
+  bounds:
+  - 72
+  - 170
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: shape-6
+  elementType: shape
+  bounds:
+  - 72
+  - 202
+  - 1456
+  - 70
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE5E9'
+- elementId: text-7
+  elementType: text
+  bounds:
+  - 96
+  - 221
+  - 1408
+  - 22.950000000000003
+  content:
+    text: CONVENTIONAL GVA £  ≠  RECURSIVE GLOBAL LABOUR GENEALOGY  /  different purposes, not rival units
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-8
+  elementType: shape
+  bounds:
+  - 72
+  - 306
+  - 390
+  - 72
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#A94E32'
+- elementId: text-9
+  elementType: text
+  bounds:
+  - 90
+  - 319
+  - 354
+  - 20.25
+  content:
+    text: H_direct  UK + OFFSHORE
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 90
+  - 347
+  - 354
+  - 18.900000000000002
+  content:
+    text: Farm + factory living labour
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-11
+  elementType: line
+  bounds:
+  - 462
+  - 342
+  - 98
+  - 88
+  viewBox:
+  - 98
+  - 88
+  points: 0,0 98,88
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.8
+    color: '#A94E32'
+- elementId: shape-12
+  elementType: shape
+  bounds:
+  - 72
+  - 400
+  - 390
+  - 72
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#A94E32'
+- elementId: text-13
+  elementType: text
+  bounds:
+  - 90
+  - 413
+  - 354
+  - 20.25
+  content:
+    text: H_allocated  GLOBAL
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-14
+  elementType: text
+  bounds:
+  - 90
+  - 441
+  - 354
+  - 18.900000000000002
+  content:
+    text: Enabling + maintenance
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-15
+  elementType: line
+  bounds:
+  - 462
+  - 430
+  - 98
+  - 6
+  viewBox:
+  - 98
+  - 6
+  points: 0,6 98,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.8
+    color: '#A94E32'
+- elementId: shape-16
+  elementType: shape
+  bounds:
+  - 72
+  - 494
+  - 390
+  - 72
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#A94E32'
+- elementId: text-17
+  elementType: text
+  bounds:
+  - 90
+  - 507
+  - 354
+  - 20.25
+  content:
+    text: T_inputs + T_capital
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 90
+  - 535
+  - 354
+  - 18.900000000000002
+  content:
+    text: Foreign + domestic stored labour
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-19
+  elementType: line
+  bounds:
+  - 462
+  - 430
+  - 98
+  - 100
+  viewBox:
+  - 98
+  - 100
+  points: 0,100 98,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.8
+    color: '#A94E32'
+- elementId: shape-20
+  elementType: shape
+  bounds:
+  - 584
+  - 330
+  - 440
+  - 200
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.6
+    color: '#A94E32'
+- elementId: text-21
+  elementType: text
+  bounds:
+  - 610
+  - 352
+  - 388
+  - 17.55
+  content:
+    text: OUTPUT GENEALOGY
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-22
+  elementType: text
+  bounds:
+  - 610
+  - 394
+  - 388
+  - 29.700000000000003
+  content:
+    text: UK HOUSEHOLD FOOD
+    fontSize: 22
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 610
+  - 430
+  - 388
+  - 29.700000000000003
+  content:
+    text: BUNDLE  b
+    fontSize: 22
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-24
+  elementType: text
+  bounds:
+  - 610
+  - 478
+  - 388
+  - 20.25
+  content:
+    text: global / actual / partial or open
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-25
+  elementType: shape
+  bounds:
+  - 1130
+  - 306
+  - 398
+  - 260
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  border:
+    style: solid
+    width: 1.2
+    color: '#96701F'
+- elementId: text-26
+  elementType: text
+  bounds:
+  - 1152
+  - 328
+  - 350
+  - 17.55
+  content:
+    text: OPEN GENEALOGIES
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#96701F'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-27
+  elementType: text
+  bounds:
+  - 1152
+  - 368
+  - 350
+  - 21.6
+  content:
+    text: Offshore direct + stored
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-28
+  elementType: text
+  bounds:
+  - 1152
+  - 404
+  - 350
+  - 21.6
+  content:
+    text: Offshore reproductive labour
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-29
+  elementType: text
+  bounds:
+  - 1152
+  - 440
+  - 350
+  - 21.6
+  content:
+    text: Opening capital vintages
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-30
+  elementType: text
+  bounds:
+  - 1152
+  - 484
+  - 350
+  - 21.6
+  content:
+    text: Unresolved ≠ zero
+    fontSize: 16
+    fontFamily: Arial
+    color: '#96701F'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-31
+  elementType: text
+  bounds:
+  - 1152
+  - 522
+  - 350
+  - 17.55
+  content:
+    text: No automatic commodity-value add.
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-32
+  elementType: line
+  bounds:
+  - 1024
+  - 430
+  - 106
+  - 1
+  viewBox:
+  - 106
+  - 1
+  points: 0,0 106,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: dash
+    width: 1.8
+    color: '#96701F'
+- elementId: shape-33
+  elementType: shape
+  bounds:
+  - 220
+  - 612
+  - 1160
+  - 66
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.2
+    color: '#A94E32'
+- elementId: text-34
+  elementType: text
+  bounds:
+  - 240
+  - 632
+  - 1120
+  - 27.0
+  content:
+    text: L_b = H_direct + H_allocated + ΣT_inputs + ΣT_capital  /  global source identities
+    fontSize: 20
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-35
+  elementType: shape
+  bounds:
+  - 72
+  - 724
+  - 1456
+  - 100
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#1D2925'
+- elementId: text-36
+  elementType: text
+  bounds:
+  - 102
+  - 744
+  - 1396
+  - 30
+  content:
+    text: 'Vital insight: territorial employment is not the total labour behind UK consumption.'
+    fontSize: 21
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-37
+  elementType: text
+  bounds:
+  - 102
+  - 782
+  - 1396
+  - 21
+  content:
+    text: The model exposes offshore production, enabling work and reproductive dependencies without silently changing value theory.
+    fontSize: 14
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-38
+  elementType: line
+  bounds:
+  - 72
+  - 824
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-39
+  elementType: text
+  bounds:
+  - 72
+  - 840
+  - 1456
+  - 17
+  content:
+    text: Speculative structure; no UK food-chain labour estimate asserted.
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-40
+  elementType: text
+  bounds:
+  - 72
+  - 866
+  - 1456
+  - 16
+  content:
+    text: ACTUAL HOURS + STRUCTURAL ASSESSMENTS PENDING EMPIRICAL EVIDENCE
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top

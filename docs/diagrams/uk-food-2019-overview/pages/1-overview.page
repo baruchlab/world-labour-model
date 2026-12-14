@@ -1,0 +1,1649 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 38
+  - 900
+  - 22
+  content:
+    text: WORLD LABOUR MODEL  /  UK FOOD 2019  /  SPECULATIVE OVERVIEW
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 72
+  - 76
+  - 1456
+  - 56
+  content:
+    text: Two accounts of economic activity
+    fontSize: 42
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 140
+  - 1456
+  - 28
+  content:
+    text: Agriculture → food manufacturing → household food consumption  /  structural comparison, not empirical labour results
+    fontSize: 19
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-4
+  elementType: shape
+  bounds:
+  - 1188
+  - 172
+  - 340
+  - 34
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#ECE0BE'
+  border:
+    style: solid
+    width: 1
+    color: '#A87927'
+- elementId: text-5
+  elementType: text
+  bounds:
+  - 1200
+  - 179
+  - 316
+  - 22
+  content:
+    text: 'LABOUR VALUES: PENDING'
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#A87927'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-6
+  elementType: line
+  bounds:
+  - 72
+  - 184
+  - 1078
+  - 1
+  viewBox:
+  - 1078
+  - 1
+  points: 0,0 1078,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.3
+    color: '#1D2925'
+- elementId: shape-7
+  elementType: shape
+  bounds:
+  - 72
+  - 226
+  - 700
+  - 250
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE5E9'
+  border:
+    style: solid
+    width: 1.6
+    color: '#355F78'
+- elementId: text-8
+  elementType: text
+  bounds:
+  - 96
+  - 246
+  - 620
+  - 22
+  content:
+    text: PUBLIC / CONVENTIONAL FRAME  /  WHOLE UK ECONOMY
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-9
+  elementType: text
+  bounds:
+  - 96
+  - 282
+  - 220
+  - 70
+  content:
+    text: 1.3%
+    fontSize: 58
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 310
+  - 288
+  - 420
+  - 28
+  content:
+    text: real GDP growth in 2019
+    fontSize: 21
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-11
+  elementType: text
+  bounds:
+  - 310
+  - 325
+  - 420
+  - 24
+  content:
+    text: ONS Blue Book 2020, volume terms
+    fontSize: 16
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-12
+  elementType: text
+  bounds:
+  - 96
+  - 374
+  - 190
+  - 26
+  content:
+    text: 3.4%
+    fontSize: 24
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-13
+  elementType: text
+  bounds:
+  - 214
+  - 378
+  - 150
+  - 22
+  content:
+    text: nominal GDP
+    fontSize: 15
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-14
+  elementType: text
+  bounds:
+  - 386
+  - 374
+  - 150
+  - 26
+  content:
+    text: 0.8%
+    fontSize: 24
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-15
+  elementType: text
+  bounds:
+  - 466
+  - 378
+  - 180
+  - 22
+  content:
+    text: household consumption
+    fontSize: 15
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-16
+  elementType: text
+  bounds:
+  - 96
+  - 414
+  - 190
+  - 26
+  content:
+    text: −1.2%
+    fontSize: 24
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-17
+  elementType: text
+  bounds:
+  - 214
+  - 418
+  - 240
+  - 22
+  content:
+    text: production output
+    fontSize: 15
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 96
+  - 446
+  - 640
+  - 20
+  content:
+    text: 'BBC: BoE forecast 1.3% (1 Aug 2019)  /  ONS actual: 1.3% (Blue Book 2020)'
+    fontSize: 13
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-19
+  elementType: shape
+  bounds:
+  - 820
+  - 226
+  - 708
+  - 250
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.6
+    color: '#A94E32'
+- elementId: text-20
+  elementType: text
+  bounds:
+  - 844
+  - 246
+  - 620
+  - 22
+  content:
+    text: THE QUESTION LEFT OPEN BY THE HEADLINE
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-21
+  elementType: text
+  bounds:
+  - 844
+  - 284
+  - 640
+  - 29
+  content:
+    text: What material and reproductive activity
+    fontSize: 24
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-22
+  elementType: text
+  bounds:
+  - 844
+  - 319
+  - 640
+  - 29
+  content:
+    text: made the food bundle possible?
+    fontSize: 24
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 850
+  - 365
+  - 630
+  - 24
+  content:
+    text: Which living hours — and whose labour?
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-24
+  elementType: text
+  bounds:
+  - 850
+  - 399
+  - 630
+  - 24
+  content:
+    text: Which previous hours were transferred or consumed?
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-25
+  elementType: text
+  bounds:
+  - 850
+  - 433
+  - 630
+  - 24
+  content:
+    text: Which claims changed without producing new hours?
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-26
+  elementType: shape
+  bounds:
+  - 72
+  - 512
+  - 700
+  - 52
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#355F78'
+- elementId: text-27
+  elementType: text
+  bounds:
+  - 94
+  - 526
+  - 656
+  - 26
+  content:
+    text: CONVENTIONAL ACCOUNT  /  £ + VOLUME INDEX
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#FBF9F3'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-28
+  elementType: shape
+  bounds:
+  - 820
+  - 512
+  - 708
+  - 52
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#A94E32'
+- elementId: text-29
+  elementType: text
+  bounds:
+  - 842
+  - 526
+  - 664
+  - 26
+  content:
+    text: LABOUR-TIME COUNTER-MODEL  /  HOURS + CLAIMS
+    fontSize: 17
+    fontFamily: Courier New
+    color: '#FBF9F3'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-30
+  elementType: shape
+  bounds:
+  - 96
+  - 604
+  - 176
+  - 120
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.4
+    color: '#355F78'
+- elementId: text-31
+  elementType: text
+  bounds:
+  - 108
+  - 625
+  - 152
+  - 24
+  content:
+    text: AGRICULTURE
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-32
+  elementType: text
+  bounds:
+  - 108
+  - 674
+  - 152
+  - 22
+  content:
+    text: output / GVA  £
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-33
+  elementType: shape
+  bounds:
+  - 326
+  - 604
+  - 176
+  - 120
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.4
+    color: '#355F78'
+- elementId: text-34
+  elementType: text
+  bounds:
+  - 338
+  - 625
+  - 152
+  - 24
+  content:
+    text: FOOD MANUFACTURING
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-35
+  elementType: text
+  bounds:
+  - 338
+  - 674
+  - 152
+  - 22
+  content:
+    text: output / GVA  £
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-36
+  elementType: shape
+  bounds:
+  - 556
+  - 604
+  - 176
+  - 120
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.4
+    color: '#355F78'
+- elementId: text-37
+  elementType: text
+  bounds:
+  - 568
+  - 625
+  - 152
+  - 24
+  content:
+    text: HOUSEHOLDS
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-38
+  elementType: text
+  bounds:
+  - 568
+  - 674
+  - 152
+  - 22
+  content:
+    text: food expenditure  £
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-39
+  elementType: line
+  bounds:
+  - 272
+  - 664
+  - 54
+  - 1
+  viewBox:
+  - 54
+  - 1
+  points: 0,0 54,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.4
+    color: '#355F78'
+- elementId: line-40
+  elementType: line
+  bounds:
+  - 502
+  - 664
+  - 54
+  - 1
+  viewBox:
+  - 54
+  - 1
+  points: 0,0 54,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.4
+    color: '#355F78'
+- elementId: text-41
+  elementType: text
+  bounds:
+  - 102
+  - 742
+  - 620
+  - 24
+  content:
+    text: Interindustry flows valued in money; final uses recorded by expenditure.
+    fontSize: 16
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-42
+  elementType: shape
+  bounds:
+  - 96
+  - 790
+  - 296
+  - 116
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE5E9'
+- elementId: text-43
+  elementType: text
+  bounds:
+  - 112
+  - 806
+  - 250
+  - 22
+  content:
+    text: PRODUCTIVITY
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-44
+  elementType: text
+  bounds:
+  - 112
+  - 840
+  - 260
+  - 24
+  content:
+    text: output or GVA per hour
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-45
+  elementType: text
+  bounds:
+  - 112
+  - 871
+  - 260
+  - 20
+  content:
+    text: one declared labour denominator
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-46
+  elementType: shape
+  bounds:
+  - 420
+  - 790
+  - 328
+  - 116
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE5E9'
+- elementId: text-47
+  elementType: text
+  bounds:
+  - 436
+  - 806
+  - 280
+  - 22
+  content:
+    text: CAPITAL + FINANCE
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-48
+  elementType: text
+  bounds:
+  - 436
+  - 840
+  - 292
+  - 24
+  content:
+    text: capital consumption / balance sheets £
+    fontSize: 16
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-49
+  elementType: text
+  bounds:
+  - 436
+  - 871
+  - 292
+  - 20
+  content:
+    text: production and finance distinguished
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-50
+  elementType: text
+  bounds:
+  - 96
+  - 931
+  - 640
+  - 22
+  content:
+    text: Useful monetary accounts — but not a recursive genealogy of actual labour.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-51
+  elementType: shape
+  bounds:
+  - 844
+  - 604
+  - 176
+  - 120
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.4
+    color: '#A94E32'
+- elementId: text-52
+  elementType: text
+  bounds:
+  - 852
+  - 625
+  - 160
+  - 24
+  content:
+    text: AGRICULTURE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-53
+  elementType: text
+  bounds:
+  - 852
+  - 674
+  - 160
+  - 22
+  content:
+    text: H_ag  actual / living
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-54
+  elementType: shape
+  bounds:
+  - 1074
+  - 604
+  - 176
+  - 120
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.4
+    color: '#A94E32'
+- elementId: text-55
+  elementType: text
+  bounds:
+  - 1082
+  - 625
+  - 160
+  - 24
+  content:
+    text: FOOD MANUFACTURING
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-56
+  elementType: text
+  bounds:
+  - 1082
+  - 674
+  - 160
+  - 22
+  content:
+    text: H_food + H_allocated
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-57
+  elementType: shape
+  bounds:
+  - 1304
+  - 604
+  - 176
+  - 120
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.4
+    color: '#A94E32'
+- elementId: text-58
+  elementType: text
+  bounds:
+  - 1312
+  - 625
+  - 160
+  - 24
+  content:
+    text: HOUSEHOLD BUNDLE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-59
+  elementType: text
+  bounds:
+  - 1312
+  - 674
+  - 160
+  - 22
+  content:
+    text: L_consumed  final use
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-60
+  elementType: line
+  bounds:
+  - 1020
+  - 664
+  - 54
+  - 1
+  viewBox:
+  - 54
+  - 1
+  points: 0,0 54,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.4
+    color: '#A94E32'
+- elementId: line-61
+  elementType: line
+  bounds:
+  - 1250
+  - 664
+  - 54
+  - 1
+  viewBox:
+  - 54
+  - 1
+  points: 0,0 54,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2.4
+    color: '#A94E32'
+- elementId: shape-62
+  elementType: shape
+  bounds:
+  - 844
+  - 748
+  - 660
+  - 100
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.2
+    color: '#A94E32'
+- elementId: text-63
+  elementType: text
+  bounds:
+  - 862
+  - 764
+  - 624
+  - 25
+  content:
+    text: L_b = H_direct + H_allocated + ΣT_inputs + ΣT_capital
+    fontSize: 18
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-64
+  elementType: text
+  bounds:
+  - 862
+  - 807
+  - 624
+  - 21
+  content:
+    text: Actual genealogy; imported and opening-vintage gaps remain open ≠ zero.
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-65
+  elementType: shape
+  bounds:
+  - 844
+  - 872
+  - 314
+  - 116
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE4D5'
+  border:
+    style: solid
+    width: 1.2
+    color: '#4E6D50'
+- elementId: text-66
+  elementType: text
+  bounds:
+  - 858
+  - 886
+  - 280
+  - 22
+  content:
+    text: NATURAL CONDITIONS
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#4E6D50'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-67
+  elementType: text
+  bounds:
+  - 858
+  - 918
+  - 286
+  - 21
+  content:
+    text: labour mixed with land / water
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-68
+  elementType: text
+  bounds:
+  - 858
+  - 950
+  - 286
+  - 20
+  content:
+    text: 'required + avoided: separate bases'
+    fontSize: 13
+    fontFamily: Arial
+    color: '#4E6D50'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-69
+  elementType: shape
+  bounds:
+  - 1182
+  - 872
+  - 322
+  - 116
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E2DCE8'
+  border:
+    style: solid
+    width: 1.2
+    color: '#67547D'
+- elementId: text-70
+  elementType: text
+  bounds:
+  - 1196
+  - 886
+  - 280
+  - 22
+  content:
+    text: CLAIMS OVERLAY
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#67547D'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-71
+  elementType: text
+  bounds:
+  - 1196
+  - 918
+  - 294
+  - 21
+  content:
+    text: debt / service / revaluation  £
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-72
+  elementType: text
+  bounds:
+  - 1196
+  - 950
+  - 294
+  - 20
+  content:
+    text: no labour created by revaluation
+    fontSize: 13
+    fontFamily: Arial
+    color: '#67547D'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-73
+  elementType: text
+  bounds:
+  - 72
+  - 1020
+  - 1400
+  - 22
+  content:
+    text: HOW TO EXPLAIN THE DISCREPANCY  /  RECONCILE WHAT IS COMMENSURABLE; CONTRAST THE REST
+    fontSize: 14
+    fontFamily: Courier New
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-74
+  elementType: text
+  bounds:
+  - 72
+  - 1058
+  - 465
+  - 22
+  content:
+    text: 01  SCOPE
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-75
+  elementType: text
+  bounds:
+  - 72
+  - 1086
+  - 465
+  - 24
+  content:
+    text: Whole-UK GDP is not a food-bundle account.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-76
+  elementType: text
+  bounds:
+  - 568
+  - 1058
+  - 465
+  - 22
+  content:
+    text: 02  VALUATION
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-77
+  elementType: text
+  bounds:
+  - 568
+  - 1086
+  - 465
+  - 24
+  content:
+    text: Currency and hours cannot be subtracted.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-78
+  elementType: text
+  bounds:
+  - 1064
+  - 1058
+  - 465
+  - 22
+  content:
+    text: 03  GENEALOGY
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-79
+  elementType: text
+  bounds:
+  - 1064
+  - 1086
+  - 465
+  - 24
+  content:
+    text: GVA is not direct + allocated + stored labour.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-80
+  elementType: text
+  bounds:
+  - 72
+  - 1138
+  - 465
+  - 22
+  content:
+    text: 04  CAPITAL
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-81
+  elementType: text
+  bounds:
+  - 72
+  - 1166
+  - 465
+  - 24
+  content:
+    text: Monetary depreciation is not actual hours transferred.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-82
+  elementType: text
+  bounds:
+  - 568
+  - 1138
+  - 465
+  - 22
+  content:
+    text: 05  REPRODUCTION
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-83
+  elementType: text
+  bounds:
+  - 568
+  - 1166
+  - 465
+  - 24
+  content:
+    text: Current technique never rewrites historical hours.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-84
+  elementType: text
+  bounds:
+  - 1064
+  - 1138
+  - 465
+  - 22
+  content:
+    text: 06  CLAIMS
+    fontSize: 15
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-85
+  elementType: text
+  bounds:
+  - 1064
+  - 1166
+  - 465
+  - 24
+  content:
+    text: Debt and revaluation alter claims, not production.
+    fontSize: 15
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-86
+  elementType: line
+  bounds:
+  - 72
+  - 1222
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-87
+  elementType: text
+  bounds:
+  - 72
+  - 1240
+  - 1456
+  - 20
+  content:
+    text: SOURCES  [1] BBC News, “Bank of England cuts UK growth forecast”, 1 Aug 2019.  [2] ONS, Blue Book 2020, “National accounts at a glance”.
+    fontSize: 13
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-88
+  elementType: text
+  bounds:
+  - 72
+  - 1268
+  - 1456
+  - 20
+  content:
+    text: STATUS  Conventional percentages are published whole-economy comparators. Labour-time structure is speculative; no UK food-chain labour
+      estimate is asserted.
+    fontSize: 13
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-89
+  elementType: text
+  bounds:
+  - 72
+  - 1294
+  - 1456
+  - 18
+  content:
+    text: 'Future empirical output: observed / estimated / derived labour events + visible data gaps + separate reproduction and claims assessments.'
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.15
+    wrap: false
+    align:
+    - left
+    - top

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc">
+<title id="title">Labour ledger and event schema</title>
+<desc id="desc">Labour ledger and event schema. Technical schema for the World Labour-Time Reproduction and Claims Model.</desc>
+<defs><marker id="arrow-rust" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#A94E32"/></marker><marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#256F69"/></marker><marker id="arrow-violet" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67547D"/></marker><marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#4E6D50"/></marker><marker id="arrow-ink" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#1D2925"/></marker></defs>
+<rect width="1600" height="1080" fill="#F4F0E6"/>
+<text x="72" y="57" fill="#A94E32" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">WORLD LABOUR MODEL  /  SCHEMA 01</text>
+<text x="72" y="120" fill="#1D2925" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="0" text-anchor="start">Labour ledger &amp; event schema</text>
+<text x="72" y="162" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start">Append-only events → validated quantities → inspectable labour genealogy</text>
+<polyline points="72,187 1528,187" fill="none" stroke="#1D2925" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="72" y="220" width="640" height="238" rx="8" fill="#FBF9F3" stroke="#1D2925" stroke-width="1.5"/>
+<text x="96" y="255" fill="#A94E32" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">COMMON EVENT ENVELOPE</text>
+<text x="96" y="299" fill="#1D2925" font-family="'Courier New', monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start">event_id  ·  event_type</text>
+<text x="96" y="334" fill="#1D2925" font-family="'Courier New', monospace" font-size="18" font-weight="400" letter-spacing="0" text-anchor="start">scenario_id  ·  sequence  ·  tick</text>
+<text x="96" y="368" fill="#1D2925" font-family="'Courier New', monospace" font-size="18" font-weight="400" letter-spacing="0" text-anchor="start">time_label?  ·  caused_by  ·  entities</text>
+<text x="96" y="402" fill="#1D2925" font-family="'Courier New', monospace" font-size="18" font-weight="400" letter-spacing="0" text-anchor="start">labour?  ·  assumptions  ·  payload</text>
+<text x="96" y="439" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Earlier causes; deterministic order; explicit provenance.</text>
+<rect x="760" y="220" width="768" height="238" rx="8" fill="#D5E4DE" stroke="#256F69" stroke-width="1.5"/>
+<text x="784" y="255" fill="#256F69" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">TYPED LABOUR QUANTITY</text>
+<text x="784" y="292" fill="#647069" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">basis</text>
+<rect x="900" y="270" width="108" height="32" rx="5" fill="#FBF9F3"/>
+<text x="954.0" y="292" fill="#256F69" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="0" text-anchor="middle">actual</text>
+<rect x="1024" y="270" width="160" height="32" rx="5" fill="#FBF9F3"/>
+<text x="1104.0" y="292" fill="#256F69" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="0" text-anchor="middle">reproduction</text>
+<rect x="1200" y="270" width="96" height="32" rx="5" fill="#FBF9F3"/>
+<text x="1248.0" y="292" fill="#256F69" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="0" text-anchor="middle">required</text>
+<rect x="1312" y="270" width="84" height="32" rx="5" fill="#FBF9F3"/>
+<text x="1354.0" y="292" fill="#256F69" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="0" text-anchor="middle">avoided</text>
+<rect x="1412" y="270" width="100" height="32" rx="5" fill="#FBF9F3"/>
+<text x="1462.0" y="292" fill="#256F69" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="0" text-anchor="middle">claimed</text>
+<text x="784" y="337" fill="#647069" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">state</text>
+<text x="900" y="332" fill="#1D2925" font-family="'Courier New', monospace" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">living · stored_remaining · stored_transferred</text>
+<text x="900" y="364" fill="#1D2925" font-family="'Courier New', monospace" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">consumed · scrapped · not_applicable</text>
+<text x="784" y="406" fill="#647069" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">provenance</text>
+<text x="960" y="401" fill="#1D2925" font-family="'Courier New', monospace" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">observed · estimated · synthetic · derived</text>
+<text x="784" y="439" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Exact decimal-string hours; incompatible bases and states cannot be added.</text>
+<text x="72" y="509" fill="#647069" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">EVENT FAMILIES  /  PAYLOADS EXTEND THE SAME ENVELOPE</text>
+<rect x="72" y="532" width="349" height="304" rx="8" fill="#E8D2C5" stroke="#A94E32" stroke-width="1.4"/>
+<text x="92" y="568" fill="#A94E32" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">LABOUR &amp; OUTPUTS</text>
+<text x="92" y="615" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">labour.expended</text>
+<text x="92" y="646" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">labour.allocated</text>
+<text x="92" y="677" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">output.produced</text>
+<text x="92" y="708" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">output.transferred</text>
+<text x="92" y="739" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">output.consumed</text>
+<text x="92" y="812" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">Direct and enabling work; output genealogy;</text><text x="92" y="827" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">final consumption.</text>
+<rect x="441" y="532" width="349" height="304" rx="8" fill="#DCE4D5" stroke="#4E6D50" stroke-width="1.4"/>
+<text x="461" y="568" fill="#4E6D50" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">STOCKS &amp; NATURE</text>
+<text x="461" y="615" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">stored_labour.opened</text>
+<text x="461" y="646" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">capital_vintage.created</text>
+<text x="461" y="677" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">stored_labour.transferred</text>
+<text x="461" y="708" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">stored_labour.scrapped</text>
+<text x="461" y="739" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">natural_condition.changed</text>
+<text x="461" y="812" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">Opening stocks, vintages and transfers;</text><text x="461" y="827" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">depletion and restoration.</text>
+<rect x="810" y="532" width="349" height="304" rx="8" fill="#E2DCE8" stroke="#67547D" stroke-width="1.4"/>
+<text x="830" y="568" fill="#67547D" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">CLAIMS  /  NOT PRODUCTION</text>
+<text x="830" y="615" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">claim.created</text>
+<text x="830" y="646" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">claim.transferred</text>
+<text x="830" y="677" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">claim.serviced</text>
+<text x="830" y="708" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">claim.revalued</text>
+<text x="830" y="739" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">claim.defaulted</text>
+<text x="830" y="770" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">claim.extinguished</text>
+<text x="830" y="812" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">Revaluation has no labour quantity;</text><text x="830" y="827" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">servicing does not create output.</text>
+<rect x="1179" y="532" width="349" height="304" rx="8" fill="#D5E4DE" stroke="#256F69" stroke-width="1.4"/>
+<text x="1199" y="568" fill="#256F69" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">ANALYSIS &amp; GOVERNANCE</text>
+<text x="1199" y="613" fill="#1D2925" font-family="'Courier New', monospace" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">analysis.reproduction_time_assessed</text>
+<text x="1199" y="644" fill="#1D2925" font-family="'Courier New', monospace" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">analysis.required_labour_assessed</text>
+<text x="1199" y="675" fill="#1D2925" font-family="'Courier New', monospace" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">analysis.avoided_labour_assessed</text>
+<text x="1199" y="706" fill="#1D2925" font-family="'Courier New', monospace" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">analysis.claimed_labour_assessed</text>
+<text x="1199" y="739" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">ledger.correction_appended</text>
+<text x="1199" y="812" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">Separate analytical bases; corrections</text><text x="1199" y="827" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start">reference prior events.</text>
+<text x="72" y="887" fill="#647069" font-family="'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="start">VALIDATION PIPELINE</text>
+<polyline points="392,946 429,946" fill="none" stroke="#A94E32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<text x="72" y="928" fill="#A94E32" font-family="'Courier New', monospace" font-size="22" font-weight="700" letter-spacing="0" text-anchor="start">01</text>
+<text x="120" y="926" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="700" letter-spacing="0" text-anchor="start">PARSE ENVELOPE</text>
+<text x="120" y="958" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">Runtime schema rejects malformed events.</text>
+<polyline points="761,946 798,946" fill="none" stroke="#A94E32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<text x="441" y="928" fill="#A94E32" font-family="'Courier New', monospace" font-size="22" font-weight="700" letter-spacing="0" text-anchor="start">02</text>
+<text x="489" y="926" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="700" letter-spacing="0" text-anchor="start">REFINE BY EVENT</text>
+<text x="489" y="958" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">Basis, state, sign and labour presence.</text>
+<polyline points="1130,946 1167,946" fill="none" stroke="#A94E32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-rust)"/>
+<text x="810" y="928" fill="#A94E32" font-family="'Courier New', monospace" font-size="22" font-weight="700" letter-spacing="0" text-anchor="start">03</text>
+<text x="858" y="926" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="700" letter-spacing="0" text-anchor="start">VALIDATE WHOLE LOG</text>
+<text x="858" y="958" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">References, genealogy, stocks and order.</text>
+<text x="1179" y="928" fill="#A94E32" font-family="'Courier New', monospace" font-size="22" font-weight="700" letter-spacing="0" text-anchor="start">04</text>
+<text x="1227" y="926" fill="#1D2925" font-family="'Courier New', monospace" font-size="17" font-weight="700" letter-spacing="0" text-anchor="start">DERIVE READ MODELS</text>
+<text x="1227" y="958" fill="#647069" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start">Summaries trace back to source events.</text>
+<polyline points="72,1000 1528,1000" fill="none" stroke="#B9B8AC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="1036" fill="#1D2925" font-family="'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start">INVARIANTS  /  source hours used once  ·  stocks never negative  ·  claims never rewrite output labour  ·  actual history is not recalculated</text>
+</svg>

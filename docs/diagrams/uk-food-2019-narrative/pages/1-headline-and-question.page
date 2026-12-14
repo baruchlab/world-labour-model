@@ -1,0 +1,489 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 28
+  - 1200
+  - 17.55
+  content:
+    text: UK FOOD 2019  /  COMPARATIVE NARRATIVE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 1400
+  - 28
+  - 128
+  - 17.55
+  content:
+    text: 01 / 08
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 66
+  - 1456
+  - 52
+  content:
+    text: The headline is real. The question is different.
+    fontSize: 37
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-4
+  elementType: text
+  bounds:
+  - 72
+  - 127
+  - 1456
+  - 25
+  content:
+    text: Published monetary growth versus the labour-time reproduction of one household food bundle
+    fontSize: 17
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-5
+  elementType: line
+  bounds:
+  - 72
+  - 170
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: shape-6
+  elementType: shape
+  bounds:
+  - 72
+  - 210
+  - 600
+  - 370
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE5E9'
+  border:
+    style: solid
+    width: 1.6
+    color: '#355F78'
+- elementId: text-7
+  elementType: text
+  bounds:
+  - 100
+  - 234
+  - 540
+  - 17.55
+  content:
+    text: PUBLIC ACCOUNT  /  WHOLE UK ECONOMY
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-8
+  elementType: text
+  bounds:
+  - 100
+  - 278
+  - 300
+  - 102
+  content:
+    text: 1.3%
+    fontSize: 82
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-9
+  elementType: text
+  bounds:
+  - 100
+  - 390
+  - 500
+  - 33.75
+  content:
+    text: real GDP growth in 2019
+    fontSize: 25
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 100
+  - 432
+  - 500
+  - 21.6
+  content:
+    text: ONS Blue Book 2020  /  volume terms
+    fontSize: 16
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-11
+  elementType: line
+  bounds:
+  - 100
+  - 474
+  - 540
+  - 1
+  viewBox:
+  - 540
+  - 1
+  points: 0,0 540,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#355F78'
+- elementId: text-12
+  elementType: text
+  bounds:
+  - 100
+  - 494
+  - 540
+  - 20.25
+  content:
+    text: 'BBC, 1 Aug 2019: BoE forecast was also 1.3%'
+    fontSize: 15
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-13
+  elementType: text
+  bounds:
+  - 100
+  - 530
+  - 540
+  - 18.900000000000002
+  content:
+    text: Forecast during 2019 ≠ ex-post ONS estimate
+    fontSize: 14
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-14
+  elementType: shape
+  bounds:
+  - 744
+  - 210
+  - 784
+  - 370
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.6
+    color: '#A94E32'
+- elementId: text-15
+  elementType: text
+  bounds:
+  - 776
+  - 234
+  - 700
+  - 17.55
+  content:
+    text: COUNTER-MODEL QUESTION
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.3
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-16
+  elementType: text
+  bounds:
+  - 776
+  - 282
+  - 700
+  - 46
+  content:
+    text: What labour reproduced
+    fontSize: 35
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-17
+  elementType: text
+  bounds:
+  - 776
+  - 334
+  - 700
+  - 46
+  content:
+    text: the household food bundle?
+    fontSize: 35
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 782
+  - 410
+  - 690
+  - 24.3
+  content:
+    text: Which living hours — and whose labour?
+    fontSize: 18
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-19
+  elementType: text
+  bounds:
+  - 782
+  - 450
+  - 690
+  - 24.3
+  content:
+    text: Which stored hours moved through inputs and capital?
+    fontSize: 18
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-20
+  elementType: text
+  bounds:
+  - 782
+  - 490
+  - 690
+  - 24.3
+  content:
+    text: Which claims changed without producing new hours?
+    fontSize: 18
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-21
+  elementType: shape
+  bounds:
+  - 72
+  - 626
+  - 1456
+  - 100
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#1D2925'
+- elementId: text-22
+  elementType: text
+  bounds:
+  - 102
+  - 646
+  - 1396
+  - 30
+  content:
+    text: GDP does not reconstruct a commodity’s labour genealogy.
+    fontSize: 21
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 102
+  - 684
+  - 1396
+  - 21
+  content:
+    text: The counter-model adds that genealogy — while preserving monetary accounts for reconciliation.
+    fontSize: 14
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-24
+  elementType: line
+  bounds:
+  - 72
+  - 824
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-25
+  elementType: text
+  bounds:
+  - 72
+  - 840
+  - 1456
+  - 17
+  content:
+    text: 'Sources: BBC News, 1 Aug 2019; ONS Blue Book 2020, National accounts at a glance.'
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-26
+  elementType: text
+  bounds:
+  - 72
+  - 866
+  - 1456
+  - 16
+  content:
+    text: SPECULATIVE STRUCTURE  /  NO UK FOOD-CHAIN LABOUR RESULT ASSERTED
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top

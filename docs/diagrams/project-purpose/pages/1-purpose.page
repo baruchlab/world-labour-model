@@ -1,0 +1,977 @@
+pageType: content
+background:
+  type: solid
+  color: '#F4F0E6'
+elements:
+- elementId: text-1
+  elementType: text
+  bounds:
+  - 72
+  - 30
+  - 1200
+  - 17.55
+  content:
+    text: WORLD LABOUR MODEL  /  PROJECT PURPOSE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-2
+  elementType: text
+  bounds:
+  - 1400
+  - 30
+  - 128
+  - 17.55
+  content:
+    text: 01 / 01
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - right
+    - top
+- elementId: text-3
+  elementType: text
+  bounds:
+  - 72
+  - 76
+  - 1456
+  - 58
+  content:
+    text: Seeing the whole economy
+    fontSize: 42
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-4
+  elementType: text
+  bounds:
+  - 72
+  - 145
+  - 1456
+  - 28
+  content:
+    text: 'Two accounts of the same world: what money records, and what makes human life possible.'
+    fontSize: 19
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-5
+  elementType: line
+  bounds:
+  - 72
+  - 190
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.2
+    color: '#1D2925'
+- elementId: shape-6
+  elementType: shape
+  bounds:
+  - 72
+  - 230
+  - 450
+  - 410
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE5E9'
+  border:
+    style: solid
+    width: 1.5
+    color: '#355F78'
+- elementId: text-7
+  elementType: text
+  bounds:
+  - 100
+  - 254
+  - 390
+  - 17.55
+  content:
+    text: THE MONETARY ACCOUNT
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-8
+  elementType: text
+  bounds:
+  - 100
+  - 290
+  - 390
+  - 78
+  content:
+    text: $ / £
+    fontSize: 62
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-9
+  elementType: text
+  bounds:
+  - 104
+  - 396
+  - 382
+  - 22.950000000000003
+  content:
+    text: Output, income and expenditure
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-10
+  elementType: text
+  bounds:
+  - 104
+  - 438
+  - 382
+  - 22.950000000000003
+  content:
+    text: Wages, debt and asset values
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-11
+  elementType: text
+  bounds:
+  - 104
+  - 480
+  - 382
+  - 22.950000000000003
+  content:
+    text: Productivity and financial claims
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-12
+  elementType: line
+  bounds:
+  - 100
+  - 534
+  - 394
+  - 1
+  viewBox:
+  - 394
+  - 1
+  points: 0,0 394,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#355F78'
+- elementId: text-13
+  elementType: text
+  bounds:
+  - 100
+  - 556
+  - 390
+  - 21.6
+  content:
+    text: What was produced, earned,
+    fontSize: 16
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-14
+  elementType: text
+  bounds:
+  - 100
+  - 588
+  - 390
+  - 21.6
+  content:
+    text: spent and owed?
+    fontSize: 16
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-15
+  elementType: shape
+  bounds:
+  - 1078
+  - 230
+  - 450
+  - 410
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E8D2C5'
+  border:
+    style: solid
+    width: 1.5
+    color: '#A94E32'
+- elementId: text-16
+  elementType: text
+  bounds:
+  - 1106
+  - 254
+  - 390
+  - 17.55
+  content:
+    text: THE LIVED REPRODUCTION ACCOUNT
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-17
+  elementType: text
+  bounds:
+  - 1106
+  - 290
+  - 390
+  - 78
+  content:
+    text: 24h
+    fontSize: 62
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-18
+  elementType: text
+  bounds:
+  - 1110
+  - 396
+  - 382
+  - 22.950000000000003
+  content:
+    text: Work, care, rest and recovery
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-19
+  elementType: text
+  bounds:
+  - 1110
+  - 438
+  - 382
+  - 22.950000000000003
+  content:
+    text: Food, housing and other people’s labour
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-20
+  elementType: text
+  bounds:
+  - 1110
+  - 480
+  - 382
+  - 22.950000000000003
+  content:
+    text: Nature, capacity and future requirements
+    fontSize: 17
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-21
+  elementType: line
+  bounds:
+  - 1106
+  - 534
+  - 394
+  - 1
+  viewBox:
+  - 394
+  - 1
+  points: 0,0 394,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#A94E32'
+- elementId: text-22
+  elementType: text
+  bounds:
+  - 1106
+  - 556
+  - 390
+  - 21.6
+  content:
+    text: What made this day possible—
+    fontSize: 16
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-23
+  elementType: text
+  bounds:
+  - 1106
+  - 588
+  - 390
+  - 21.6
+  content:
+    text: and can there be another?
+    fontSize: 16
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: shape-24
+  elementType: shape
+  bounds:
+  - 622
+  - 310
+  - 356
+  - 250
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#FBF9F3'
+  border:
+    style: solid
+    width: 1.8
+    color: '#1D2925'
+- elementId: text-25
+  elementType: text
+  bounds:
+  - 664
+  - 334
+  - 272
+  - 17.55
+  content:
+    text: THE ORGANISING FIGURE
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#647069'
+    bold: true
+    letterSpacing: 1.4
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-26
+  elementType: text
+  bounds:
+  - 660
+  - 382
+  - 280
+  - 37.800000000000004
+  content:
+    text: ONE HUMAN
+    fontSize: 28
+    fontFamily: Arial
+    color: '#1D2925'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-27
+  elementType: text
+  bounds:
+  - 660
+  - 424
+  - 280
+  - 43.2
+  content:
+    text: LIFE-DAY
+    fontSize: 32
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-28
+  elementType: text
+  bounds:
+  - 660
+  - 482
+  - 280
+  - 21.6
+  content:
+    text: socially reproduced
+    fontSize: 16
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-29
+  elementType: text
+  bounds:
+  - 660
+  - 516
+  - 280
+  - 17.55
+  content:
+    text: labour power ≠ actual labour
+    fontSize: 13
+    fontFamily: Courier New
+    color: '#67547D'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-30
+  elementType: line
+  bounds:
+  - 522
+  - 356
+  - 100
+  - 1
+  viewBox:
+  - 100
+  - 1
+  points: 100,0 0,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: '#355F78'
+- elementId: text-31
+  elementType: text
+  bounds:
+  - 526
+  - 302
+  - 92
+  - 17.55
+  content:
+    text: access
+    fontSize: 13
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-32
+  elementType: text
+  bounds:
+  - 526
+  - 322
+  - 92
+  - 16.200000000000003
+  content:
+    text: $ / claims
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-33
+  elementType: line
+  bounds:
+  - 522
+  - 510
+  - 100
+  - 1
+  viewBox:
+  - 100
+  - 1
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: '#355F78'
+- elementId: text-34
+  elementType: text
+  bounds:
+  - 526
+  - 526
+  - 92
+  - 17.55
+  content:
+    text: work →
+    fontSize: 13
+    fontFamily: Arial
+    color: '#355F78'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-35
+  elementType: text
+  bounds:
+  - 526
+  - 548
+  - 92
+  - 16.200000000000003
+  content:
+    text: output
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#355F78'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-36
+  elementType: line
+  bounds:
+  - 978
+  - 356
+  - 100
+  - 1
+  viewBox:
+  - 100
+  - 1
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: '#A94E32'
+- elementId: text-37
+  elementType: text
+  bounds:
+  - 986
+  - 302
+  - 84
+  - 17.55
+  content:
+    text: capacity
+    fontSize: 13
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-38
+  elementType: text
+  bounds:
+  - 986
+  - 322
+  - 84
+  - 16.200000000000003
+  content:
+    text: reproduced
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-39
+  elementType: line
+  bounds:
+  - 978
+  - 510
+  - 100
+  - 1
+  viewBox:
+  - 100
+  - 1
+  points: 100,0 0,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: '#A94E32'
+- elementId: text-40
+  elementType: text
+  bounds:
+  - 986
+  - 526
+  - 84
+  - 17.55
+  content:
+    text: care + work
+    fontSize: 13
+    fontFamily: Arial
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: text-41
+  elementType: text
+  bounds:
+  - 986
+  - 548
+  - 84
+  - 16.200000000000003
+  content:
+    text: actual life
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-42
+  elementType: shape
+  bounds:
+  - 614
+  - 222
+  - 372
+  - 44
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#DCE4D5'
+  border:
+    style: solid
+    width: 1
+    color: '#4E6D50'
+- elementId: text-43
+  elementType: text
+  bounds:
+  - 626
+  - 235
+  - 348
+  - 16.200000000000003
+  content:
+    text: OTHER LIFE-DAYS + NATURAL CONDITIONS
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#4E6D50'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: line-44
+  elementType: line
+  bounds:
+  - 800
+  - 266
+  - 1
+  - 44
+  viewBox:
+  - 1
+  - 44
+  points: 0,0 0,44
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.8
+    color: '#4E6D50'
+- elementId: shape-45
+  elementType: shape
+  bounds:
+  - 614
+  - 594
+  - 372
+  - 44
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#E2DCE8'
+  border:
+    style: solid
+    width: 1
+    color: '#67547D'
+- elementId: text-46
+  elementType: text
+  bounds:
+  - 626
+  - 607
+  - 348
+  - 16.200000000000003
+  content:
+    text: UK + OFFSHORE / PAID + UNPAID
+    fontSize: 12
+    fontFamily: Courier New
+    color: '#67547D'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - center
+    - top
+- elementId: shape-47
+  elementType: shape
+  bounds:
+  - 72
+  - 694
+  - 1456
+  - 112
+  shapeName: roundRect
+  adjustments:
+  - 10000
+  fill:
+    type: solid
+    color: '#1D2925'
+- elementId: text-48
+  elementType: text
+  bounds:
+  - 102
+  - 716
+  - 1396
+  - 34
+  content:
+    text: 'Our purpose: connect the two accounts.'
+    fontSize: 25
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-49
+  elementType: text
+  bounds:
+  - 102
+  - 760
+  - 1396
+  - 23
+  content:
+    text: Trace output to living and stored labour, human reproduction, natural conditions and claims—without turning life into money.
+    fontSize: 16
+    fontFamily: Arial
+    color: '#FBF9F3'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: line-50
+  elementType: line
+  bounds:
+  - 72
+  - 834
+  - 1456
+  - 1
+  viewBox:
+  - 1456
+  - 1
+  points: 0,0 1456,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: '#B9B8AC'
+- elementId: text-51
+  elementType: text
+  bounds:
+  - 72
+  - 850
+  - 1456
+  - 17
+  content:
+    text: No quantities asserted in this diagram. Human worth is not measured by labour supplied; unknown activity is a visible gap, not zero.
+    fontSize: 12
+    fontFamily: Arial
+    color: '#647069'
+    bold: false
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
+- elementId: text-52
+  elementType: text
+  bounds:
+  - 72
+  - 874
+  - 1456
+  - 15
+  content:
+    text: MONEY IS A RECORD AND A CLAIM  /  HUMAN ACTIVITY IS LIVED AND REPRODUCED  /  THE MODEL LINKS THEM
+    fontSize: 11
+    fontFamily: Courier New
+    color: '#A94E32'
+    bold: true
+    letterSpacing: 0
+    lineHeight: 1.1
+    wrap: false
+    align:
+    - left
+    - top
