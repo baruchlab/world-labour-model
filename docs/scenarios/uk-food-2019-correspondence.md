@@ -82,7 +82,7 @@ The actual global-production genealogy independently produces a synthetic moneta
 9 actual hours × £12/h = £108
 ```
 
-Because both are synthetic monetary quantities for the same reference basket, the scenario can calculate a £52 correspondence gap. That gap is an explanatory object. It does not measure labour transfer, exploitation, or unequal exchange.
+Because both are synthetic monetary quantities for the same reference basket, the scenario can calculate a £52 correspondence gap. That gap is an explanatory indicator: it makes the discrepancy between monetary price and the labour-derived monetary equivalent visible. With an explicit labour boundary, monetary correspondence, and evidenced transfer mechanism, it can support estimates of labour transfer, exploitation, and unequal exchange. This is central to analysing the discrepancy between what people contribute and what they receive. The gap alone is not the quantity transferred or a self-sufficient identification of the mechanism.
 
 ![Market-price bridge](../assets/diagrams/uk-food-2019-correspondence/04-market-price-bridge.svg)
 

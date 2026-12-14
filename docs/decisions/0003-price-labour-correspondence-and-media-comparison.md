@@ -114,7 +114,7 @@ A price–labour deviation may be calculated only after both sides are monetary 
 D_{is}=P^{observed}_i-M_{is}
 \]
 
-The deviation is an explanatory starting point. It is decomposed through price formation, distribution, boundary, coverage, classification, timing, and data evidence. It is not automatically surplus, exploitation, unequal exchange, or a labour transfer.
+The deviation is an explanatory indicator. It is decomposed through price formation, distribution, boundary, coverage, classification, timing, and data evidence. With declared labour boundaries, monetary correspondence rules, and evidenced mechanisms, it can support estimates of surplus distribution, exploitation, unequal exchange, and labour transfer. No single deviation is itself the quantity transferred or a self-sufficient identification of the mechanism.
 
 ## 6. Event and assessment extensions
 
