@@ -99,7 +99,11 @@ Five synthetic experiments hold labour history fixed while changing monetary cor
 
 ## Interactive correspondence prototype
 
-The [prototype source and run instructions](packages/web/README.md) implement labour-boundary and correspondence controls, component-level provenance inspection, exact live formulas, account export, actual/reproduction comparison, a price bridge, and a separate claims overlay. All displayed values derive from the validated synthetic scenario; no empirical dataset or historical time axis has been added.
+The [prototype source and deployment instructions](packages/web/README.md) implement labour-boundary and correspondence controls, component-level provenance inspection, exact live formulas, account export, actual/reproduction comparison, a price bridge, and a separate claims overlay. All displayed values derive from the validated synthetic scenario; no empirical dataset or historical time axis has been added.
+
+**Public access:** the included GitHub Actions workflow deploys the complete interactive application to GitHub Pages. After enabling **Settings → Pages → GitHub Actions**, the published address is **https://baruchlab.github.io/world-labour-model/**. Visitors only need a browser.
+
+For local development:
 
 ```bash
 cd packages/web
