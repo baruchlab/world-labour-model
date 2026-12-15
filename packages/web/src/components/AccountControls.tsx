@@ -61,7 +61,7 @@ export function AccountControls({
 
       <fieldset className="control-group">
         <legend>Labour boundary</legend>
-        <p className="control-help">Each larger boundary contains every earlier component once.</p>
+        <p className="control-help">Each larger boundary adds another layer of labour to the account.</p>
         <div className="boundary-list">
           {boundaries.map((boundary) => {
             const copy = BOUNDARY_COPY[boundary.boundary_id]
@@ -91,7 +91,7 @@ export function AccountControls({
 
       <fieldset className="control-group">
         <legend>Money–labour correspondence</legend>
-        <p className="control-help">A scenario coefficient, not an observed wage or universal value conversion.</p>
+        <p className="control-help">Set the £ value assigned to each hour for this scenario.</p>
         <div className="rule-grid">
           {RULES.map((rule) => (
             <button
@@ -153,7 +153,7 @@ export function AccountControls({
 
       <div className="control-note">
         <span className="gold-dot" aria-hidden="true" />
-        <p><strong>All coefficients are synthetic.</strong> Unknown genealogies remain open; they are never silently set to zero.</p>
+        <p><strong>Synthetic coefficients.</strong> Open genealogies stay visible as open questions for development.</p>
       </div>
     </aside>
   )

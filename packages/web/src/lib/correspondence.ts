@@ -16,7 +16,7 @@ export const BOUNDARY_COPY: Record<string, { title: string; description: string 
   },
   reproduction: {
     title: 'Extended social reproduction',
-    description: 'Adds actual reproductive labour without changing its value status.',
+    description: 'Adds reproductive labour under its declared extended-reproduction classification.',
   },
 }
 

@@ -76,14 +76,14 @@ export function PriceBridgePanel({ scenario, account }: PriceBridgePanelProps) {
       <div className="formula-block prominent-formula">
         <span className="section-label">COMPATIBLE MONETARY SUBTRACTION</span>
         <code data-testid="price-formula">D = £{price.toString()} − £{account.money.toString()} = {formatMoney(gap)}</code>
-        <p>Both operands are monetary quantities for the same reference basket. No hour is subtracted from a pound.</p>
+        <p>Both operands use pounds for the same reference basket; hours remain in the labour account.</p>
       </div>
 
       <div className="interpretation-block">
         <span className="section-label">INTERPRETATION</span>
-        <h3>A discrepancy to investigate, not a residual to name.</h3>
-        <p>The gap can indicate unequal exchange and support estimates of labour transfer when the labour boundary, monetary correspondence, and transfer mechanism are made explicit. This is central to analysing the difference between what people contribute and what they receive.</p>
-        <p className="open-gap">No empirical price anchor has been imported. This demonstration does not report an observed UK market price or an estimated empirical transfer.</p>
+        <h3>Investigate the gap between contribution and monetary recognition.</h3>
+        <p>The gap supports investigations of unequal exchange and estimates of labour transfer under an explicit labour boundary, monetary correspondence, and transfer mechanism. This is central to analysing the difference between what people contribute and what they receive.</p>
+        <p className="open-gap">All prices and transfers in this micro-example are synthetic scenario values chosen to demonstrate the method.</p>
       </div>
     </section>
   )

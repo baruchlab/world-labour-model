@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react'
-import { BookOpen, Download, X } from 'lucide-react'
+import { ArrowUpRight, BookOpen, Download, X } from 'lucide-react'
 import scenarioData from './data/correspondence-scenarios.json'
 import { AccountControls } from './components/AccountControls'
 import { CorrespondencePanel } from './components/CorrespondencePanel'
@@ -15,10 +15,10 @@ const scenario = scenarioData as unknown as Scenario
 type View = 'correspondence' | 'reproduction' | 'price' | 'claims'
 
 const VIEWS: Array<{ id: View; label: string }> = [
-  { id: 'correspondence', label: 'Correspondence' },
-  { id: 'reproduction', label: 'Actual / reproduction' },
-  { id: 'price', label: 'Price bridge' },
-  { id: 'claims', label: 'Claims overlay' },
+  { id: 'correspondence', label: 'Labour ↔ money' },
+  { id: 'reproduction', label: 'Actual / current labour' },
+  { id: 'price', label: 'Price gap' },
+  { id: 'claims', label: 'Financial claims' },
 ]
 
 export default function App() {
@@ -89,12 +89,18 @@ export default function App() {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <a className="brand" href="#main-content" aria-label="World Labour Model — main content">
+        <a
+          className="brand"
+          href="https://github.com/baruchlab/world-labour-model#readme"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="World Labour Model — project README on GitHub (opens in new tab)"
+        >
           <span className="brand-mark" aria-hidden="true"><i /><i /></span>
           <span>WORLD LABOUR MODEL</span>
         </a>
         <div className="topbar-actions">
-          <span className="scenario-chip"><i aria-hidden="true" />UK · 2019 · SYNTHETIC</span>
+          <span className="scenario-chip"><i aria-hidden="true" />UK 2019 · SYNTHETIC CASE</span>
           {(activeView === 'correspondence' || activeView === 'price') && (
             <button className="secondary-button export-button" type="button" onClick={exportAccount}>
               <Download size={17} aria-hidden="true" />Export account
@@ -109,10 +115,39 @@ export default function App() {
       <main id="main-content">
         <section className="intro" aria-labelledby="page-title">
           <div>
-            <span className="section-label">UK 2019 FOOD STUDY · SYNTHETIC CORRESPONDENCE</span>
-            <h1 id="page-title">What does the price of food account for?</h1>
+            <span className="section-label">A LABOUR-CENTRED COUNTER-MODEL</span>
+            <h1 id="page-title">Put labour back at the centre of growth.</h1>
           </div>
-          <p>Compare one synthetic £160 household food basket with the actual labour behind it: 2 hours of UK direct work, 3 hours of stored labour transferred, 4 hours of offshore direct work, and—when the boundary is extended—5 hours of reproductive labour. Change the £/hour correspondence to compare those hours with monetary equivalents, the purchasers’ price, and separate financial claims.</p>
+          <p>Orthodox economic accounts summarise activity through money. Those summaries obscure material labour, coercion, reproductive work, and claims on future labour. The World Labour Model constructs a parallel account of real activity on Earth and places labour at the centre of economic understanding.</p>
+        </section>
+
+        <section className="project-narrative" aria-label="Why the World Labour Model matters">
+          <article>
+            <span className="narrative-number">01 / THE PROBLEM</span>
+            <h2>Money appears transparent while its social content stays obscure.</h2>
+            <p>GDP, productivity, and asset values conceal who works, under what conditions, and who holds enforceable claims over output and future labour.</p>
+          </article>
+          <article>
+            <span className="narrative-number">02 / THE COUNTER-MODEL</span>
+            <h2>Reconstruct the activity behind the monetary account.</h2>
+            <p>We trace living and stored labour, reproductive work, material extraction, coercion, and financial claims across global production. The reckoning is vast; our speculative methods make it systematic and inspectable.</p>
+          </article>
+          <article>
+            <span className="narrative-number">03 / THE CORRESPONDENCE TEST</span>
+            <h2>Compare what labour contributes with what money recognises.</h2>
+            <p>Declared £/hour correspondences reveal the distance between labour, prices, and incomes. They bring work intensification, new extraction, and expanding claims on future labour into the story of growth.</p>
+            <a className="project-link" href="https://github.com/baruchlab/world-labour-model#readme" target="_blank" rel="noreferrer">
+              Develop the model with us <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
+          </article>
+        </section>
+
+        <section className="case-intro" aria-labelledby="case-title">
+          <div>
+            <span className="section-label">MICRO-EXAMPLE · UK 2019</span>
+            <h2 id="case-title">One food basket demonstrates the method.</h2>
+          </div>
+          <p>Use a synthetic £160 household food basket to change the labour boundary and £/hour correspondence. Compare the resulting monetary equivalent with the price and financial claims, and see whose activity each account recognises.</p>
         </section>
 
         <nav className="view-tabs" aria-label="Instrument views" role="tablist">
@@ -150,8 +185,8 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p><strong>One synthetic reference food basket.</strong> No empirical dataset imported. No live observation. No historical time axis.</p>
-        <span>Actual hours immutable · Provenance visible · Units separate</span>
+        <p><strong>Synthetic UK 2019 micro-example.</strong> A reproducible demonstration of the labour-centred accounting method.</p>
+        <a href="https://github.com/baruchlab/world-labour-model#readme" target="_blank" rel="noreferrer">Project README &amp; development <ArrowUpRight size={14} aria-hidden="true" /></a>
       </footer>
 
       <dialog
@@ -164,24 +199,21 @@ export default function App() {
       >
         <div className="dialog-content">
           <button className="icon-button dialog-close" type="button" onClick={() => aboutDialog.current?.close()} aria-label="Close about dialog"><X size={20} /></button>
-          <span className="section-label">ABOUT THIS INSTRUMENT</span>
-          <h2 id="about-title">A correspondence layer, not a universal conversion.</h2>
-          <p>This prototype explores how monetary quantities correspond to actual human labour under explicit theoretical and accounting choices. It does not treat actual hours, by themselves, as Marxian value.</p>
-          <h3>What you can inspect</h3>
-          <ul>
-            <li>Four nested labour boundaries, from UK direct labour to extended social reproduction.</li>
-            <li>Uniform and component-specific synthetic monetary coefficients.</li>
-            <li>Separate actual and reproduction-time assessments.</li>
-            <li>A monetary price bridge and a distinct legal/financial claims overlay.</li>
-          </ul>
-          <h3>Provenance</h3>
+          <span className="section-label">ABOUT THE WORLD LABOUR MODEL</span>
+          <h2 id="about-title">An account of the activity that makes the economy.</h2>
+          <p>Orthodox economic narratives summarise growth, productivity, and wealth in money. This model reconstructs the labour, social reproduction, material conditions, and legal claims behind those summaries. It connects what people contribute with what they receive and what institutions claim from future labour.</p>
+          <h3>Why labour correspondences matter</h3>
+          <p>A declared £/hour correspondence turns a labour genealogy into a monetary equivalent for comparison with prices, incomes, and claims. Changing the boundary shows whose work enters the account. Changing the coefficient tests the monetary recognition of that work. The resulting gaps guide investigations of unequal exchange, coercion, surplus distribution, and claims on future labour.</p>
+          <h3>The UK 2019 micro-example</h3>
+          <p>One synthetic £160 household food basket demonstrates the method through UK direct labour, stored labour, offshore labour, and reproductive labour. This small example develops methods for a comprehensive account of real activity on Earth.</p>
+          <h3>Development method</h3>
+          <p>The project combines event-level labour records, explicit assumptions, source provenance, open genealogies, and reproducible scenarios. Its objective is a labour-centred account of economic reproduction that people can inspect, challenge, and develop.</p>
           <dl className="about-meta">
             <div><dt>Scenario</dt><dd>{scenario.scenario_id}</dd></div>
-            <div><dt>Source status</dt><dd>Synthetic throughout</dd></div>
-            <div><dt>Empirical anchors</dt><dd>None imported</dd></div>
+            <div><dt>Input status</dt><dd>Synthetic demonstration values</dd></div>
             <div><dt>Canonical input</dt><dd>packages/scenarios/uk-food-2019/correspondence-scenarios.json</dd></div>
           </dl>
-          <p className="dialog-note">Every £ value, hour quantity, coefficient, and claim shown here belongs to the synthetic demonstration. Nothing is presented as an observed empirical UK labour-value estimate.</p>
+          <p className="dialog-note">Every value in this micro-example is a declared scenario parameter used to demonstrate the accounting method.</p>
         </div>
       </dialog>
     </div>

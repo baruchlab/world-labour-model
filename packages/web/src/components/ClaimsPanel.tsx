@@ -29,7 +29,7 @@ export function ClaimsPanel({ scenario, position, onPositionChange }: ClaimsPane
         </div>
         <fieldset className="control-group">
           <legend>Synthetic claim position</legend>
-          <p className="control-help">T0 and T1 are scenario positions, not observed dates or a historical time series.</p>
+          <p className="control-help">T0 and T1 label two synthetic balance-sheet positions.</p>
           <div className="boundary-list">
             {([
               ['t0', 'Position T0', 'Debt £60 · assets £200'],
@@ -46,19 +46,19 @@ export function ClaimsPanel({ scenario, position, onPositionChange }: ClaimsPane
         </fieldset>
         <div className="control-note claims-note">
           <Scale size={18} aria-hidden="true" />
-          <p><strong>Claims are enforceable rights.</strong> Their administration and enforcement may require labour, recorded through separate labour events.</p>
+          <p><strong>Claims are enforceable rights.</strong> Their administration and enforcement require labour recorded through separate labour events.</p>
         </div>
       </aside>
 
       <section className="stage" aria-label="Claims and production comparison">
         <div className="stage-heading">
-          <div><span className="section-label">CLAIMS / PRODUCTION</span><h2>Asset values can rise while production stays fixed.</h2></div>
-          <span className="synthetic-badge">NO INVENTED TIME AXIS</span>
+          <div><span className="section-label">CLAIMS / PRODUCTION</span><h2>Asset values rise while production stays fixed.</h2></div>
+          <span className="synthetic-badge">TWO SYNTHETIC POSITIONS</span>
         </div>
 
         <div className="quantity-pair fixed-production">
           <div className="quantity labour-quantity"><span>ACTUAL GLOBAL LABOUR</span><strong>{formatHours(actual.hours)}</strong><small>Unchanged between T0 and T1</small></div>
-          <div className="quantity money-quantity"><span>PRODUCTION EQUIVALENT</span><strong>{formatMoney(actual.money)}</strong><small>Change: £0 · no new production inferred</small></div>
+          <div className="quantity money-quantity"><span>PRODUCTION EQUIVALENT</span><strong>{formatMoney(actual.money)}</strong><small>£108 in each position · change £0</small></div>
         </div>
 
         <div className="claims-visual">
@@ -74,7 +74,7 @@ export function ClaimsPanel({ scenario, position, onPositionChange }: ClaimsPane
           <div className="claim-row">
             <div><span>Asset valuation</span><strong data-testid="claim-asset">{formatMoney(assets)}</strong></div>
             <div className="claim-track"><span style={{ width: `${assets.abs().div(scale).times(100).toNumber()}%` }} /></div>
-            <small>Capitalised valuation, not embodied labour</small>
+            <small>Capitalised valuation recorded in the claims account</small>
           </div>
         </div>
 
@@ -94,7 +94,7 @@ export function ClaimsPanel({ scenario, position, onPositionChange }: ClaimsPane
         <div className="formula-block prominent-formula">
           <span className="section-label">CLAIMS RECONCILIATION</span>
           <code>Δdebt = £85 − £60 = £25 &nbsp; · &nbsp; Δassets = £260 − £200 = £60 &nbsp; · &nbsp; Δproduction = £0</code>
-          <p>Debt and asset valuations are never added to production or converted directly into labour hours.</p>
+          <p>Debt and asset valuations stay in the claims account; labour and production retain their own units.</p>
         </div>
       </section>
     </>

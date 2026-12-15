@@ -23,7 +23,7 @@ export function ReproductionPanel({ scenario, techniqueId, onTechniqueChange }: 
         </div>
         <fieldset className="control-group">
           <legend>Reproduction technique</legend>
-          <p className="control-help">Assess the labour required now without rewriting labour actually performed.</p>
+          <p className="control-help">Estimate the labour a technique requires today while preserving the hours actually performed.</p>
           <div className="boundary-list technique-list">
             {scenario.reproduction_techniques.map((item) => (
               <label className={`boundary-option ${techniqueId === item.technique_id ? 'selected' : ''}`} key={item.technique_id}>
@@ -43,8 +43,8 @@ export function ReproductionPanel({ scenario, techniqueId, onTechniqueChange }: 
 
       <section className="stage" aria-label="Actual and reproduction labour comparison">
         <div className="stage-heading">
-          <div><span className="section-label">ACTUAL / REPRODUCTION</span><h2>Technical change does not rewrite history.</h2></div>
-          <span className="synthetic-badge">NO ADDITION ACROSS BASES</span>
+          <div><span className="section-label">ACTUAL / REPRODUCTION</span><h2>History and current technique answer different questions.</h2></div>
+          <span className="synthetic-badge">TWO LABOUR BASES · DISPLAYED SEPARATELY</span>
         </div>
 
         <div className="basis-comparison">
@@ -59,7 +59,7 @@ export function ReproductionPanel({ scenario, techniqueId, onTechniqueChange }: 
               <div><dt>Components</dt><dd>UK direct + stored + offshore</dd></div>
             </dl>
           </div>
-          <div className="basis-divider"><span>SEPARATE BASES</span><strong>≠</strong><span>DO NOT ADD</span></div>
+          <div className="basis-divider"><span>DISTINCT BASES</span><strong>↔</strong><span>COMPARE SEPARATELY</span></div>
           <div className="basis-column reproduction-basis">
             <span className="section-label">CURRENT ASSESSMENT</span>
             <h3>{technique.label}</h3>
@@ -76,12 +76,12 @@ export function ReproductionPanel({ scenario, techniqueId, onTechniqueChange }: 
         <div className="formula-block prominent-formula">
           <span className="section-label">REPRODUCTION DERIVATION</span>
           <code data-testid="reproduction-formula">M<sub>R</sub> = {technique.hours} reproduction h × £{technique.rate_gbp_per_hour}/h = {formatMoney(reproductionMoney)}</code>
-          <p>The actual genealogy remains 9 h and £108 under its own declared correspondence, regardless of R1 or R2.</p>
+          <p>The actual genealogy holds at 9 h and £108 under its declared correspondence while R1 and R2 assess reproduction time.</p>
         </div>
 
         <div className="immutable-note">
           <LockKeyhole size={18} aria-hidden="true" />
-          <p><strong>9 actual hours remain 9 actual hours.</strong> R1 and R2 answer a reproduction-time question; neither alters the event record or adds hours to the actual genealogy.</p>
+          <p><strong>9 actual hours remain 9 actual hours.</strong> R1 and R2 assess reproduction time while the event record and actual genealogy stay fixed.</p>
         </div>
       </section>
     </>

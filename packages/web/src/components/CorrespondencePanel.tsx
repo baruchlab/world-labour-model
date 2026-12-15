@@ -23,22 +23,33 @@ export function CorrespondencePanel({
     <section className="stage" aria-label="Live correspondence result">
       <div className="stage-heading">
         <div>
-          <span className="section-label">LIVE CORRESPONDENCE</span>
-          <h2>One labour history. Alternative monetary readings.</h2>
+          <span className="section-label">THE CORRESPONDENCE TEST</span>
+          <h2>What does money recognise in this labour history?</h2>
         </div>
         <span className="synthetic-badge">SYNTHETIC OUTPUT</span>
       </div>
 
       <div className="quantity-pair">
         <div className="quantity labour-quantity">
-          <span>ACTUAL LABOUR IN BOUNDARY</span>
+          <span>ACTUAL LABOUR INCLUDED</span>
           <strong data-testid="labour-hours">{formatHours(account.hours)}</strong>
-          <small>Hours remain unchanged by the monetary rule</small>
+          <small>Set by the labour genealogy and boundary</small>
         </div>
         <div className="quantity money-quantity">
           <span>MONETARY LABOUR EQUIVALENT</span>
           <strong data-testid="monetary-equivalent">{formatMoney(account.money)}</strong>
-          <small>Derived synthetic £ for the same reference basket</small>
+          <small>Hours × your declared £/hour coefficient</small>
+        </div>
+      </div>
+
+      <div className="correspondence-explanation">
+        <div>
+          <span className="section-label">BOUNDARIES REVEAL INCLUSION</span>
+          <p>Bring UK, offshore, stored, and reproductive labour into the account.</p>
+        </div>
+        <div>
+          <span className="section-label">COEFFICIENTS REVEAL VALUATION</span>
+          <p>Test how money recognises that activity and expose the gap between contribution and price.</p>
         </div>
       </div>
 
@@ -46,7 +57,7 @@ export function CorrespondencePanel({
         <div className="visual-title">
           <div>
             <span className="section-label">LABOUR GENEALOGY</span>
-            <h3>Fourteen hours available; {formatDecimal(account.hours)} included</h3>
+            <h3>{formatDecimal(account.hours)} of 14 hours inside this account</h3>
           </div>
           <span className="unit-note">Unit: actual hours</span>
         </div>
@@ -69,6 +80,12 @@ export function CorrespondencePanel({
         </div>
       </div>
 
+      <details className="account-details">
+        <summary>
+          <span>Inspect labour components, provenance, and formula</span>
+          <ChevronDown className="details-chevron" size={18} aria-hidden="true" />
+        </summary>
+        <div className="account-details-content">
       <div className="component-ledger">
         <div className="ledger-heading">
           <span>COMPONENT</span><span>CLASSIFICATION</span><span>HOURS</span><span className="sr-only">DETAILS</span>
@@ -104,7 +121,7 @@ export function CorrespondencePanel({
                   <p className="component-calculation">
                     {term
                       ? `${component.hours} h × £${term.rate.toString()}/h = ${formatMoney(term.money)}`
-                      : 'Outside the current calculation. Its actual hours remain recorded in the scenario.'}
+                      : 'This component remains recorded outside the selected boundary.'}
                   </p>
                 </div>
               )}
@@ -116,13 +133,15 @@ export function CorrespondencePanel({
       <div className="formula-block">
         <span className="section-label">DERIVATION</span>
         <code data-testid="account-formula">{account.formula}</code>
-        <p>Money and hours are related by a declared coefficient; neither unit is substituted for the other.</p>
+        <p>A declared coefficient relates money and hours while preserving both units.</p>
       </div>
 
       <div className="immutable-note">
         <LockKeyhole size={18} aria-hidden="true" />
-        <p><strong>Actual hours are immutable.</strong> Changing the coefficient or boundary changes the current account, not the historical labour record.</p>
+        <p><strong>Actual hours are immutable.</strong> Coefficient and boundary controls change the current account while the historical labour record stays fixed.</p>
       </div>
+        </div>
+      </details>
     </section>
   )
 }
